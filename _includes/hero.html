@@ -1,22 +1,26 @@
 {% comment %} 
   Inputs:
-    title: The hero title (default: page.title, site.title).
+    title: The hero title (default: page.title).
     subtitle: A paragraph below the title (default: page.subtitle).
-    cover: Image URL before the title (default: page.cover).
+    cover: Image URL to display.
 {% endcomment %}
 
-{% assign title = include.title | default: page.title | default: site.title %}
+{% assign title = include.title | default: page.title %}
 {% assign subtitle = include.subtitle | default: page.subtitle %}
 {% assign cover = include.cover | default: page.cover %}
 
 <div class="hero">
   <div class="content">
-    {% if cover %}
-      <div class="cover" style="background-image: url({{ cover }})"> </div>
-    {% endif %}
     <div class="text">  
       <h1>{{ title | markdownify | remove: '<p>' | remove: '</p>' }}</h1>
-      {{ subtitle | markdownify }}
-    </div>
+        {{ subtitle | markdownify }}
+      </div>
+      {% if cover %}
+        <div class="covers">
+          <div style="transform: rotate(4deg); width: 50%; margin-left: 10%">
+            {% include polaroid.html url = cover %}
+          </div>
+        </div>
+      {% endif %}
   </div>
 </div>

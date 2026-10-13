@@ -17,12 +17,12 @@ body {
     min-height: 100vh;
 
     margin: 0;
-
-    background: colors.$background;
-
+    
     font-family: typography.$font-family-global;
     font-size: typography.$font-size-5;
-    color: colors.$foreground;
+    color: colors.$foreground-main;
+
+    background: colors.$background-main;
 }
 
 h1,
@@ -62,4 +62,8 @@ h6 {
 
 p {
     margin: layout.$spacing-medium 0;
+}
+
+a {
+    color: colors.$primary-main;
 }

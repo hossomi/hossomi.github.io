@@ -1,0 +1,12 @@
+{% comment %} 
+  Inputs:
+    links:
+      - label: The link label.
+        url: The link URL.
+{% endcomment %}
+
+<nav>
+  {% for link in site.data.pt.links %}
+    <a href="{{ link.url }}">{{ link.label }}</a>
+  {% endfor %}
+</nav>

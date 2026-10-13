@@ -3,11 +3,10 @@
 @use "../variables/typography.scss";
 
 footer {
-    background: colors.$background-light;
+    padding: layout.$spacing-small;
     font-size: typography.$font-size-6;
     text-align: center;
-
-    padding: layout.$spacing-small;
+    background: colors.$background-light;
 }
 
 .default-content {
@@ -15,45 +14,45 @@ footer {
     overflow: auto;
 }
 
-// Common useful classes
+// // Common useful classes
 
-.panel {
-    position: relative;
-    max-width: 75%;
+// .panel {
+//     position: relative;
+//     max-width: 75%;
 
-    margin: layout.$spacing-xlarge auto;
-    padding: layout.$spacing-medium layout.$spacing-xlarge;
+//     margin: layout.$spacing-xlarge auto;
+//     padding: layout.$spacing-medium layout.$spacing-xlarge;
     
-    font-size: typography.$font-size-4;
-    text-align: center;
+//     font-size: typography.$font-size-4;
+//     text-align: center;
 
-    background: colors.$gray-light;
-    $border-width: 150px;
-    $border-height: 4px;
+//     background: colors.$gray-light;
+//     $border-width: 150px;
+//     $border-height: 4px;
 
-    &:before {
-        content: '';
-        display: block;
-        position: absolute;
-        width: $border-width;
-        height: $border-height;
-        left: 0;
-        right: 0;
-        top: calc($border-height * -0.5);
-        margin: 0 auto;
-        background: colors.$secondary-medium;
-    }
+//     &:before {
+//         content: '';
+//         display: block;
+//         position: absolute;
+//         width: $border-width;
+//         height: $border-height;
+//         left: 0;
+//         right: 0;
+//         top: calc($border-height * -0.5);
+//         margin: 0 auto;
+//         background: colors.$secondary-medium;
+//     }
 
-    &:after {
-        content: '';
-        display: block;
-        position: absolute;
-        width: $border-width;
-        height: $border-height;
-        left: 0;
-        right: 0;
-        bottom: calc($border-height * 0.5);
-        margin: 0 auto;
-        background: colors.$secondary-medium;
-    }
-}
+//     &:after {
+//         content: '';
+//         display: block;
+//         position: absolute;
+//         width: $border-width;
+//         height: $border-height;
+//         left: 0;
+//         right: 0;
+//         bottom: calc($border-height * 0.5);
+//         margin: 0 auto;
+//         background: colors.$secondary-medium;
+//     }
+// }

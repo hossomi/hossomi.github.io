@@ -1,0 +1,24 @@
+@use "variables/colors.scss";
+@use "variables/layout.scss";
+@use "variables/typography.scss";
+
+div.polaroid {
+    $shadow-color: rgba(30, 30, 30, 1);
+
+    display: flex;
+    flex-direction: column;
+    aspect-ratio: 0.85;
+    padding: 5%;
+    background: colors.$background-light;
+    box-shadow:
+        0 0 5px $shadow-color,
+        0 15px 15px -10px $shadow-color;
+
+    .picture {
+        aspect-ratio: 0.95;
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: 50%;
+        box-shadow: inset 0 0 10px -8px $shadow-color;
+    }
+}

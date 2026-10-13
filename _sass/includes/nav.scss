@@ -1,0 +1,22 @@
+@use "variables/colors.scss";
+@use "variables/layout.scss";
+@use "variables/typography.scss";
+
+nav {
+    display: flex;
+    height: layout.$nav-height;
+    margin: 0 auto;
+    color: colors.$foreground-light;
+    background: colors.$gray-dark;
+
+    a {
+        padding: 0 layout.$spacing-large;
+        line-height: layout.$nav-height;
+        color: colors.$foreground-light;
+        text-decoration: none;
+
+        &:hover {
+            background: colors.$primary-dark;
+        }
+    }
+}

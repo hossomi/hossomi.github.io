@@ -1,21 +1,22 @@
-$primary-light: #E6F2DD;
-$primary-medium: #618764;
-$primary-dark: #273338;
+$primary-light: #EBEFE4;
+$primary-main: #658252;
+$primary-dark: #27341D;
+$primary-accent: #589A42;
 
-$secondary-light: #C9AD82;
-$secondary-medium: #8B6544 ;
-$secondary-dark: #332A24;
+$secondary-light: #E5DEC3;
+$secondary-main: #7C5E43;
+$secondary-dark: #5A5245;
+$secondary-accent: #C96E63;
 
 $gray-light: #f0f0f0;
-$gray-medium: #A0A0A0;
+$gray-main: #A0A0A0;
 $gray-dark: #101010;
 
-$background-light: $primary-light;
-$background-medium: $primary-medium;
-$background-dark: $primary-dark;
-$background: $background-light;
+$background-light: #FAF7F2;
+$background-main: #F2ECE4;
+$background-dark: #ECE5DC;
 
-$foreground-light: $gray-light;
-$foreground-medium: $gray-medium;
-$foreground-dark: $gray-dark;
-$foreground: $foreground-dark;
+$foreground-light: $background-light;
+$foreground-main: $primary-dark;
+$foreground-dark: $secondary-dark;
+

@@ -3,8 +3,10 @@
 @use "variables/typography.scss";
 
 div.hero {
-    background: colors.$background-dark;
+    // height: calc(100vh - layout.$nav-height);
+    box-shadow: rgba(0, 0, 0, 0.5) 0 10px;
     color: colors.$foreground-light;
+    background: colors.$primary-dark;
     
     div.content {
         display: flex;
@@ -12,21 +14,18 @@ div.hero {
 
         max-width: layout.$content-max;
         width: 100%;
+        height: 100%;
         
         margin: 0 auto;
-        
-        
-        div.cover {
-            flex: 1;
-            background-size: cover;
-            background-repeat: no-repeat;
-            background-position-x: 50%;
-            box-shadow: inset black 0px 0px 10px;
-        }
+        padding: layout.$spacing-xlarge 0;
         
         div.text {
-            flex: 2;
+            flex: 1;
             padding: layout.$spacing-xlarge 0;
+        }
+
+        div.covers {
+            flex: 1;
         }
         
         h1 {
