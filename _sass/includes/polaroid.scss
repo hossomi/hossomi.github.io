@@ -8,7 +8,9 @@ div.polaroid {
     display: flex;
     flex-direction: column;
     aspect-ratio: 0.85;
+
     padding: 5%;
+    
     background: colors.$background-light;
     box-shadow:
         0 0 5px $shadow-color,

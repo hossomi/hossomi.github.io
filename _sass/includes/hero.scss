@@ -3,13 +3,19 @@
 @use "variables/typography.scss";
 
 div.hero {
-    // height: calc(100vh - layout.$nav-height);
-    box-shadow: rgba(0, 0, 0, 0.5) 0 10px;
+    position: relative;
     color: colors.$foreground-light;
-    background: colors.$primary-dark;
-    
+
+    // Hard cover: cloth texture, rounded thick bottom edge and a soft shadow below.
+    background-color: colors.$primary-dark;
+    background-image: url("/assets/images/backgrounds/hardcover.svg");
+    box-shadow:
+        inset 0 -3px 3px black,
+        0 5px 10px -2px black;
+
     div.content {
-        display: flex;
+        display: grid;
+        grid-template-columns: 4fr 1fr;
         gap: layout.$spacing-xlarge;
 
         max-width: layout.$content-max;
@@ -20,12 +26,12 @@ div.hero {
         padding: layout.$spacing-xlarge 0;
         
         div.text {
-            flex: 1;
             padding: layout.$spacing-xlarge 0;
         }
 
-        div.covers {
-            flex: 1;
+        div.cover {
+            align-self: stretch;
+            margin-left: auto;
         }
         
         h1 {
