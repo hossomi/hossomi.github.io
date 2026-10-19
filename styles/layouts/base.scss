@@ -1,0 +1,15 @@
+@use "../variables/colors.scss";
+@use "../variables/layout.scss";
+@use "../variables/typography.scss";
+
+div.base.content {
+    flex-grow: 1;
+    overflow: auto;
+}
+
+footer {
+    padding: layout.$spacing-small;
+    font-size: typography.$font-size-6;
+    text-align: center;
+    background: colors.$background-light;
+}

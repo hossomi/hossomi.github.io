@@ -10,5 +10,8 @@ collections:
     output: true
     permalink: /:collection/:slug
 
+sass:
+  sass_dir: styles
+
 defaults:
   language: pt
