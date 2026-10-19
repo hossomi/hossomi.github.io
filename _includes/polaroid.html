@@ -1,8 +1,9 @@
 {% comment %} 
   Inputs:
     url: Picture URL
+    tilt: Angle to tilt picture
 {% endcomment %}
 
-<div class="polaroid">
+<div class="polaroid" style="transform: rotate({{ include.tilt | default: '0' }})">
     <div class="picture" style="background-image: url({{ include.url }})"></div>
 </div>

@@ -17,9 +17,7 @@
       </div>
       {% if cover %}
         <div class="cover">
-          <div style="transform: rotate(4deg)">
-            {% include polaroid.html url = cover %}
-          </div>
+          {% include polaroid.html url = cover tilt = '5deg'%}
         </div>
       {% endif %}
   </div>
