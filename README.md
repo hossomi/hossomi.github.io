@@ -69,6 +69,7 @@ The site is built on Jekyll 4 and deployed to GitHub Pages using GitHub Actions.
 
 - Ruby (last tested with 3.4.7)
     - For development, [`rbenv`](https://github.com/rbenv/rbenv-installer#rbenv-installer) is recommended. Installing system dependencies may be needed.
+- NodeJS (for CSS linting only; last tested with 24.22.0)
 
 ### Running
 
@@ -82,4 +83,11 @@ To start a local server:
 ```shell
 # Serve at http://localhost:4000
 bundle exec jekyll serve
+```
+
+### Linting
+
+To lint and CSS (always review changes):
+```shell
+npx stylelint "**/*.scss" --fix
 ```

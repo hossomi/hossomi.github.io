@@ -16,12 +16,12 @@ div.hero {
         grid-template-columns: 4fr 1fr;
         gap: layout.$spacing-xlarge;
 
-        max-width: layout.$content-max;
         width: 100%;
+        max-width: layout.$content-max;
         height: 100%;
-        
-        margin: 0 auto;
+
         padding: layout.$spacing-xlarge layout.$spacing-medium;
+        margin: 0 auto;
         
         div.text {
             padding: layout.$spacing-xlarge 0;

@@ -18,9 +18,9 @@ div.polaroid {
 
     .picture {
         aspect-ratio: 0.95;
-        background-size: cover;
         background-repeat: no-repeat;
         background-position: 50%;
+        background-size: cover;
         box-shadow: inset 0 0 10px -8px $shadow-color;
     }
 }

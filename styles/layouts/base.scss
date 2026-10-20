@@ -12,18 +12,19 @@ footer {
     background-image: url("/assets/images/backgrounds/hardcover.svg");
     
     div.inner {
-        background-color: colors.$secondary-light;
-        border-radius: 0 0 layout.$spacing-small layout.$spacing-small;
-        
         min-height: 100px;
 
         margin: layout.$spacing-medium;
         margin-top: 0;
 
+        background-color: colors.$secondary-light;
+        border-radius: 0 0 layout.$spacing-small layout.$spacing-small;
+
         div.content {
             max-width: layout.$content-max;
-            margin: 0 auto;
+            
             padding: layout.$spacing-xlarge layout.$spacing-medium;
+            margin: 0 auto;
         }
     }
 }
