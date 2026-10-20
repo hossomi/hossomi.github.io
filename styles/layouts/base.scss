@@ -8,8 +8,22 @@ div.base.content {
 }
 
 footer {
-    padding: layout.$spacing-small;
-    font-size: typography.$font-size-6;
-    text-align: center;
-    background: colors.$background-light;
+    background-color: colors.$primary-dark;
+    background-image: url("/assets/images/backgrounds/hardcover.svg");
+    
+    div.inner {
+        background-color: colors.$secondary-light;
+        border-radius: 0 0 layout.$spacing-small layout.$spacing-small;
+        
+        min-height: 100px;
+
+        margin: layout.$spacing-medium;
+        margin-top: 0;
+
+        div.content {
+            max-width: layout.$content-max;
+            margin: 0 auto;
+            padding: layout.$spacing-xlarge layout.$spacing-medium;
+        }
+    }
 }

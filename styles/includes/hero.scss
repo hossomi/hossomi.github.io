@@ -3,10 +3,8 @@
 @use "variables/typography.scss";
 
 div.hero {
-    position: relative;
     color: colors.$foreground-light;
 
-    // Hard cover: cloth texture, rounded thick bottom edge and a soft shadow below.
     background-color: colors.$primary-dark;
     background-image: url("/assets/images/backgrounds/hardcover.svg");
     box-shadow:
@@ -23,7 +21,7 @@ div.hero {
         height: 100%;
         
         margin: 0 auto;
-        padding: layout.$spacing-xlarge 0;
+        padding: layout.$spacing-xlarge layout.$spacing-medium;
         
         div.text {
             padding: layout.$spacing-xlarge 0;
