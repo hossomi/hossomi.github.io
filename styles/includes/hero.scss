@@ -3,6 +3,9 @@
 @use "variables/typography.scss";
 
 div.hero {
+    position: relative;
+    z-index: 1;
+    
     color: colors.$foreground-light;
 
     background-color: colors.$primary-dark;

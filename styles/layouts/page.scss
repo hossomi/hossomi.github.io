@@ -5,16 +5,27 @@
 div.page.content {
     flex-grow: 1;
 
-    width: 100%;
-    min-width: layout.$content-small;
-    max-width: layout.$content-max;
-
-    padding: layout.$spacing-large layout.$spacing-medium;
-    margin: 0 auto;
+    background-color: colors.$background-main;
+    background-image: url("/assets/images/backgrounds/paper.svg");
 
     h1 {
         text-align: center;
         text-transform: uppercase;
         letter-spacing: 0.1em;
+    }
+
+    section {
+        width: 100%;
+        min-height: 20em;
+        
+        box-shadow: 0 5px 15px -10px black;
+
+        div.content {
+            min-width: layout.$content-small;
+            max-width: layout.$content-max;
+
+            padding: layout.$spacing-medium layout.$spacing-medium;
+            margin: 0 auto;
+        }
     }
 }
