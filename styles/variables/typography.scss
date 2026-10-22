@@ -3,7 +3,7 @@ $default-serif: "Georgia", "Times", "serif";
 $default-monospace: "Monaco", "Consolas", "Lucida Console", "monospace";
 
 $font-family-global: $default-sans-serif;
-$font-family-header: $default-serif;
+$font-family-header: "Papernotes", $default-serif;
 
 $font-size-1: 2.441em !default;
 $font-size-2: 1.953em !default;
