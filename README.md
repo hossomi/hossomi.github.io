@@ -31,6 +31,7 @@ The table below describes the general project structure that MUST be respected. 
 | `content/_{language}/` | Content pages per language.                                                                       |
 | `styles/`              | Styles. MAY contain variable files.                                                               |
 | `assets/images/`       | Images. MAY contain subfolders to organize by category.                                           |
+| `assets/fonts/`        | Fonts.                                                                                            |
 | `.github/`             | Deployment workflows.                                                                             |
 
 ### Styles
@@ -45,6 +46,7 @@ General rules:
 
 | Path                      |                                                                                  |
 | ------------------------- | -------------------------------------------------------------------------------- |
+| `fonts.scss`              | Custom font definitions.                                                         |
 | `site.scss`               | Base style applied to all pages. MUST be agnostic of the page kind and contents. |
 | `includes/{include}.scss` | Style for specific include in `../_includes/{include}.html`.                     |
 | `layouts/{layout}.scss`   | Style for specific layout in `../_layouts/{layout}.html`.                        |
@@ -91,3 +93,5 @@ To lint and CSS (always review changes):
 ```shell
 npx stylelint "**/*.scss" --fix
 ```
+
+> ⚠️ Always lint before comitting.

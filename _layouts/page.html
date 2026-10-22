@@ -7,12 +7,9 @@ layout: base
 # subtitle: header subtitle
 ---
 
-<nav>
-  {% include nav.html %}
-</nav>
-
 {% include hero.html %}
 
 <div class="page content">
+  {% include nav.html %}
   {{ content }}
 </div>

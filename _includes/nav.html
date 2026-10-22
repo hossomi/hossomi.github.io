@@ -6,7 +6,9 @@
 {% endcomment %}
 
 <nav>
-  {% for link in site.data.pt.links %}
-    <a href="{{ link.url }}">{{ link.label }}</a>
-  {% endfor %}
+  <div class="content">
+    {% for link in site.data.pt.links %}
+      <a href="{{ link.url }}">{{ link.label }}</a>
+    {% endfor %}
+  </div>
 </nav>

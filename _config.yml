@@ -1,5 +1,8 @@
 title: Marcelo Y. B. Hossomi
 url: 'https://hossomi.github.io'
+  
+defaults:
+  language: pt
 
 collections_dir: content
 collections:
@@ -13,5 +16,8 @@ collections:
 sass:
   sass_dir: styles
 
-defaults:
-  language: pt
+exclude:
+  - README.md
+  - package.json
+  - package-lock.json
+  - stylelint.config.mjs
