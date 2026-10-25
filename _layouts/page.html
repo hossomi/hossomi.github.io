@@ -9,7 +9,12 @@ layout: base
 
 {% include hero.html %}
 
-<div class="page content">
-  {% include nav.html %}
-  {{ content }}
-</div>
+<div class="page">
+  {% include sidebar.html title='Início' %}
+  <div class="page-content">
+    {% include nav.html %}
+    {{ content }}
+  </div>
+</div>  
+
+{% include footer.html %}

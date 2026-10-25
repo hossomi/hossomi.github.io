@@ -1,0 +1,20 @@
+@use "variables/colors.scss";
+@use "variables/layout.scss";
+@use "variables/typography.scss";
+@use "variables/mixins.scss";
+
+aside {
+    position: sticky;
+
+    width: layout.$sidebar-width;
+    min-width: layout.$sidebar-width;
+    margin: 0 0 0 auto;
+
+    filter: drop-shadow(0 2px 2px colors.$shadow-light);
+
+    div.sidebar-content {
+        @include mixins.page-marker;
+
+        padding: layout.$spacing-large layout.$spacing-small calc(layout.$spacing-small + layout.$nav-marker-tip)
+    }
+}

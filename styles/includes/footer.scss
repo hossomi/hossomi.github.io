@@ -1,0 +1,18 @@
+@use "variables/colors.scss";
+@use "variables/layout.scss";
+@use "variables/typography.scss";
+
+footer {
+    background-color: colors.$primary-dark;
+    background-image: url("/assets/images/backgrounds/hardcover.svg");
+    
+    div.footer-content {
+        min-height: 100px;
+        max-width: layout.$content-max;
+
+        padding: layout.$spacing-xlarge layout.$spacing-medium;
+        margin: 0 auto;
+
+        color: colors.$foreground-light;
+    }
+}

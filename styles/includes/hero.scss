@@ -14,7 +14,7 @@ div.hero {
         inset 0 -2px 2px colors.$shadow-dark,
         0 2px 5px colors.$shadow-dark;
 
-    div.content {
+    div.hero-content {
         display: grid;
         grid-template-columns: 1fr auto;
         gap: layout.$spacing-xlarge;
@@ -26,11 +26,11 @@ div.hero {
         padding: layout.$spacing-large layout.$spacing-medium;
         margin: 0 auto;
         
-        div.text {
-            padding: layout.$spacing-xlarge 0;
+        div.hero-text {
+            padding: layout.$spacing-large 0;
         }
 
-        div.cover {
+        div.hero-cover {
             min-height: 100%;
             aspect-ratio: 0.85;
         }

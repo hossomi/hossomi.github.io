@@ -1,11 +1,13 @@
 @use "variables/colors.scss";
 @use "variables/layout.scss";
 @use "variables/typography.scss";
+@use "variables/mixins.scss";
 
 nav {
+    position: sticky;
     height: layout.$nav-height;
 
-    div.content {
+    div.nav-content {
         display: flex;
         gap: layout.$nav-marker-gap;
         justify-content: flex-end;
@@ -18,28 +20,14 @@ nav {
         filter: drop-shadow(0 2px 2px colors.$shadow-light);
 
         a {
+            @include mixins.page-marker;
+
             min-width: layout.$nav-marker-width;
 
             padding: layout.$spacing-medium layout.$spacing-small calc(layout.$spacing-small + layout.$nav-marker-tip);
             margin-top: calc(-1 * layout.$spacing-small);
-            
-            font-family: typography.$font-family-header;
-            font-size: typography.$font-size-4;
-            color: colors.$foreground-main;
-            text-align: center;
+
             text-decoration: none;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-
-            background-color: colors.$secondary-light;
-
-            clip-path: polygon(
-                0 0,
-                100% 0,
-                100% 100%,
-                50% calc(100% - layout.$nav-marker-tip),
-                0 100%
-            );
 
             transform-origin: top center;
             transition: transform 0.15s;

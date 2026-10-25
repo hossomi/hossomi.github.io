@@ -10,13 +10,13 @@
 {% assign cover = include.cover | default: page.cover %}
 
 <div class="hero">
-  <div class="content">
-    <div class="text">  
+  <div class="hero-content">
+    <div class="hero-text">  
       <h1>{{ title | markdownify | remove: '<p>' | remove: '</p>' }}</h1>
         {{ subtitle | markdownify }}
       </div>
       {% if cover %}
-        <div class="cover">
+        <div class="hero-cover">
           {% include polaroid.html url = cover tilt = '5deg'%}
         </div>
       {% endif %}
