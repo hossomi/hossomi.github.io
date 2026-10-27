@@ -8,13 +8,14 @@ aside {
 
     width: layout.$sidebar-width;
     min-width: layout.$sidebar-width;
-    margin: 0 0 0 auto;
+    margin-left: auto;
+    padding-left: layout.$spacing-medium;
 
     filter: drop-shadow(0 2px 2px colors.$shadow-light);
 
     div.sidebar-content {
         @include mixins.page-marker;
 
-        padding: layout.$spacing-large layout.$spacing-small calc(layout.$spacing-small + layout.$nav-marker-tip)
+        padding: layout.$spacing-large layout.$spacing-small calc(layout.$spacing-small + layout.$nav-tab-tip)
     }
 }

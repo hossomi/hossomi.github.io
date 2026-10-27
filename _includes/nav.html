@@ -1,14 +1,22 @@
 {% comment %} 
-  Inputs:
-    links:
-      - label: The link label.
-        url: The link URL.
+  Data files:
+    - nav.yml
+    - {language}/nav.yml
 {% endcomment %}
+
+{% assign language = page.language %}
+{% assign local = site.data[language] %}
 
 <nav>
   <div class="nav-content">
-    {% for link in site.data.pt.links %}
-      <a href="{{ link.url }}">{{ link.label }}</a>
+    {% for item in site.data.nav %}
+      {% assign item_local = local.nav[forloop.index0] %}
+      {% if page.collection %}
+        {% assign item_url = item.url %}
+      {% else %}  
+        {% assign item_url = language | append: "/" | append: item.url %}
+      {% endif  %}
+      <a href="{{ item_url }}">{{ item_local.label }}</a>
     {% endfor %}
   </div>
 </nav>

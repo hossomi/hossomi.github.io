@@ -3,16 +3,18 @@ $content-medium: 768px !default;
 $content-large: 1280px !default;
 $content-max: $content-large !default;
 
-$spacing-xsmall: 0.25em !default;
-$spacing-small: 0.5em !default;
-$spacing-medium: 1em !default;
-$spacing-large: 2em !default;
-$spacing-xlarge: 3em !default;
+$spacing-xsmall: 0.25rem !default;
+$spacing-small: 0.5rem !default;
+$spacing-medium: 1rem !default;
+$spacing-large: 2rem !default;
+$spacing-xlarge: 3rem !default;
 
-$nav-height: 3em;
-$nav-marker-width: 150px;
-$nav-marker-gap: $spacing-small;
-$nav-marker-tilt: 1.5deg;
-$nav-marker-tip: $spacing-small;
+$gutter: $spacing-medium;
 
-$sidebar-width: 200px;
+$sidebar-width: 12rem;
+
+$nav-height: 3rem;
+$nav-tab-width: calc($sidebar-width - $gutter);
+$nav-tab-gap: $gutter;
+$nav-tab-tilt: 1.5deg;
+$nav-tab-tip: $spacing-small;

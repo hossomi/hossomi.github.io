@@ -1,12 +1,12 @@
 {% comment %} 
   Inputs:
-    title: The hero title (default: page.title).
+    title: The hero title (default: page.title, site.title).
     subtitle: A paragraph below the title (default: page.subtitle).
     cover: Image URL to display.
 {% endcomment %}
 
-{% assign title = include.title | default: page.title %}
-{% assign subtitle = include.subtitle | default: page.subtitle %}
+{% assign title = include.title | default: page.title | default: site.title %}
+{% assign subtitle = include.subtitle | default: page.subtitle | default: site.subitle %}
 {% assign cover = include.cover | default: page.cover %}
 
 <div class="hero">

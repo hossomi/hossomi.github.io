@@ -9,12 +9,12 @@ nav {
 
     div.nav-content {
         display: flex;
-        gap: layout.$nav-marker-gap;
+        gap: layout.$nav-tab-gap;
         justify-content: flex-end;
 
         max-width: layout.$content-max;
 
-        padding: 0 layout.$spacing-medium;
+        padding-right: layout.$spacing-medium;
         margin: 0 auto;
 
         filter: drop-shadow(0 2px 2px colors.$shadow-light);
@@ -22,9 +22,9 @@ nav {
         a {
             @include mixins.page-marker;
 
-            min-width: layout.$nav-marker-width;
+            min-width: layout.$nav-tab-width;
 
-            padding: layout.$spacing-medium layout.$spacing-small calc(layout.$spacing-small + layout.$nav-marker-tip);
+            padding: layout.$spacing-medium layout.$spacing-small calc(layout.$spacing-small + layout.$nav-tab-tip);
             margin-top: calc(-1 * layout.$spacing-small);
 
             text-decoration: none;
@@ -33,11 +33,11 @@ nav {
             transition: transform 0.15s;
 
             &:nth-child(odd) {
-                transform: rotate(layout.$nav-marker-tilt);
+                transform: rotate(layout.$nav-tab-tilt);
             }
 
             &:nth-child(even) {
-                transform: rotate(calc(-1 * layout.$nav-marker-tilt));
+                transform: rotate(calc(-1 * layout.$nav-tab-tilt));
             }
 
             &:hover {

@@ -12,5 +12,5 @@
     
     background-color: colors.$secondary-light;
     
-    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - layout.$nav-marker-tip), 0 100%);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - layout.$nav-tab-tip), 0 100%);
 }

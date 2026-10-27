@@ -5,22 +5,20 @@
 div.page {
     display: flex;
     flex-grow: 1;
+    gap: layout.$spacing-medium;
     
-    // min-width: layout.$content-small;
-    // max-width: layout.$content-max;
-    // padding: layout.$spacing-medium layout.$spacing-medium;
-    // margin: 0 auto;
-    
+    padding-bottom: layout.$spacing-xlarge;
+
     background-color: colors.$background-main;
     background-image: url("/assets/images/backgrounds/paper.svg");
     
-    div.page-content {
+    div.page-body {
         flex-grow: 1;
-        // background: rgb(0 0 255 / 25%);
+        gap: layout.$spacing-medium;
 
-        min-width: calc(layout.$content-small - layout.$sidebar-width);
-        max-width: calc(layout.$content-max - layout.$sidebar-width);
-        padding: 0 layout.$spacing-medium layout.$spacing-medium;
+        // Body uses the remaining width after sidebar and gap
+        min-width: calc(layout.$content-small - layout.$sidebar-width - layout.$spacing-medium);
+        max-width: calc(layout.$content-max - layout.$sidebar-width - layout.$spacing-medium);
         margin: 0 auto 0 0;
 
         h1 {
