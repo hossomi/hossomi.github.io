@@ -1,0 +1,25 @@
+{% comment %}
+{% endcomment %}
+
+{% assign current_language = page.collection | default: site.default_language %}
+
+<div class="topbar">
+  <div class="topbar-languages">
+    {% for language in site.data.languages %}
+      {% unless forloop.first %}-{% endunless %}
+      {% if language.collection == current_language %}
+        <span>{{ language.label }}</span>
+      {% else %}
+        {% comment %}
+          The site home page sits outside a collection, so must check it.
+        {% endcomment %}
+        {% if page.collection %}
+          {% assign language_url = page.url | replace_first: page.collection, language.collection %}
+        {% else %}  
+          {% assign language_url = language.collection | append: page.url %}
+        {% endif  %}
+        <a href="{{ language_url }}">{{ language.label }}</a>
+      {% endif %}
+    {% endfor %}
+  </div>
+</div>

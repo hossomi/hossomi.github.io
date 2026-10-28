@@ -1,22 +1,26 @@
 {% comment %} 
   Data files:
-    - nav.yml
-    - {language}/nav.yml
+    - tabs.yml
+    - {language}/tabs.yml
 {% endcomment %}
 
-{% assign language = page.language %}
+{% assign language = page.collection | default: site.default_language %}
 {% assign local = site.data[language] %}
 
 <nav>
   <div class="nav-content">
-    {% for item in site.data.nav %}
-      {% assign item_local = local.nav[forloop.index0] %}
+    {% for tab in site.data.tabs %}      
+      {% comment %}
+        The site home page sits outside a collection, so must check it.
+      {% endcomment %}
       {% if page.collection %}
-        {% assign item_url = item.url %}
+        {% assign tab_url = tab.url %}
       {% else %}  
-        {% assign item_url = language | append: "/" | append: item.url %}
+        {% assign tab_url = language | append: "/" | append: tab.url %}
       {% endif  %}
-      <a href="{{ item_url }}">{{ item_local.label }}</a>
+      {% assign tab_local = local.tabs[forloop.index0] %}
+      
+      <a href="{{ tab_url }}">{{ tab_local.label }}</a>
     {% endfor %}
   </div>
 </nav>

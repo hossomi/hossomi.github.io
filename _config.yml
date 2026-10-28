@@ -1,5 +1,6 @@
 title: Marcelo Hossomi
 url: 'https://hossomi.github.io'
+default_language: pt
 
 defaults:
   - scope:
@@ -8,7 +9,10 @@ defaults:
       title: Marcelo Hossomi
       subtitle: Engenheiro de software. Artista amador. Apenas humano.
       cover: /assets/images/profile-large.png
-      language: pt
+  - scope:
+      type: en
+    values:
+      subtitle: Software engineer. Amateur artist. Just human.
 
 collections_dir: content
 collections:

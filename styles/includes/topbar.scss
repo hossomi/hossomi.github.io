@@ -1,0 +1,35 @@
+@use "variables/colors";
+@use "variables/layout";
+@use "variables/typography";
+@use "sass:color";
+
+div.topbar {
+    display: flex;
+    max-width: layout.$content-max;
+
+    padding: layout.$spacing-small layout.$spacing-medium;
+    margin: 0 auto;
+
+    div.topbar-languages {
+        margin-left: auto;
+        
+        font-family: typography.$font-family-header;
+        font-size: typography.$font-size-4;
+        color: colors.$primary-main;
+
+        span {
+            color: colors.$foreground-light;
+            text-decoration: underline;
+            text-underline-offset: layout.$spacing-xsmall;
+        }
+
+        a {
+            color: color.scale(colors.$foreground-light, $alpha: -20%);
+            text-decoration: none;
+
+            &:hover {
+                color: white;
+            }
+        }
+    }
+}

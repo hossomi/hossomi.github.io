@@ -60,7 +60,7 @@ The site supports multiple languages. Each language has its own folders:
 
 General rules:
 - **Default:** MUST use portuguese as default language.
-- **Content and data only:** layouts and includes MUST be language-agnostic.
+- **Content and data only:** layouts and includes MUST be language-agnostic. If they contain text, it must come from localized data files.
 - **URL:** language MUST be in the URL (e.g. `{base url}/pt/about`) except the landing page.
 
 ## Development

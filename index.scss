@@ -1,14 +1,15 @@
 ---
 ---
 
-@use "fonts.scss";
-@use "site.scss";
+@use "fonts";
+@use "site";
 
-@use "layouts/base.scss";
-@use "layouts/page.scss";
+@use "layouts/base";
+@use "layouts/page";
 
-@use "includes/nav.scss";
-@use "includes/footer.scss";
-@use "includes/hero.scss";
-@use "includes/polaroid.scss";
-@use "includes/sidebar.scss";
+@use "includes/nav";
+@use "includes/footer";
+@use "includes/hero";
+@use "includes/polaroid";
+@use "includes/sidebar";
+@use "includes/topbar";
