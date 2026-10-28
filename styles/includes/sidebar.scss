@@ -1,15 +1,15 @@
-@use "variables/colors.scss";
-@use "variables/layout.scss";
-@use "variables/typography.scss";
-@use "variables/mixins.scss";
+@use "variables/colors";
+@use "variables/layout";
+@use "variables/typography";
+@use "variables/mixins";
 
 aside {
     position: sticky;
 
     width: layout.$sidebar-width;
     min-width: layout.$sidebar-width;
-    margin-left: auto;
     padding-left: layout.$spacing-medium;
+    margin-left: auto;
 
     filter: drop-shadow(0 2px 2px colors.$shadow-light);
 

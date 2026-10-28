@@ -1,6 +1,6 @@
-@use "variables/colors.scss";
-@use "variables/layout.scss";
-@use "variables/typography.scss";
+@use "variables/colors";
+@use "variables/layout";
+@use "variables/typography";
 
 @mixin page-marker {
     font-family: typography.$font-family-header;

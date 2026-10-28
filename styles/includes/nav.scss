@@ -1,7 +1,7 @@
-@use "variables/colors.scss";
-@use "variables/layout.scss";
-@use "variables/typography.scss";
-@use "variables/mixins.scss";
+@use "variables/colors";
+@use "variables/layout";
+@use "variables/typography";
+@use "variables/mixins";
 
 nav {
     position: sticky;

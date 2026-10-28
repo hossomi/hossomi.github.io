@@ -1,18 +1,14 @@
-@use "variables/colors.scss";
-@use "variables/layout.scss";
-@use "variables/typography.scss";
+@use "variables/colors";
+@use "variables/layout";
+@use "variables/typography";
 
-footer {
-    background-color: colors.$primary-dark;
-    background-image: url("/assets/images/backgrounds/hardcover.svg");
-    
-    div.footer-content {
-        min-height: 100px;
-        max-width: layout.$content-max;
+div.footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    max-width: layout.$content-max;
 
-        padding: layout.$spacing-xlarge layout.$spacing-medium;
-        margin: 0 auto;
+    min-height: 100px;
 
-        color: colors.$foreground-light;
-    }
+    padding: layout.$spacing-xlarge layout.$spacing-medium;
+    margin: 0 auto;
 }

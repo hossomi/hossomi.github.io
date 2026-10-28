@@ -1,11 +1,11 @@
-@use "../variables/colors.scss";
-@use "../variables/layout.scss";
-@use "../variables/typography.scss";
+@use "../variables/colors";
+@use "../variables/layout";
+@use "../variables/typography";
 
 body {
     div.base-content {
         display: flex;
-        flex-direction: column;
         flex-grow: 1;
+        flex-direction: column;
     }
 }

@@ -1,49 +1,36 @@
-@use "variables/colors.scss";
-@use "variables/layout.scss";
-@use "variables/typography.scss";
+@use "variables/colors";
+@use "variables/layout";
+@use "variables/typography";
 
 div.hero {
-    position: relative;
-    z-index: 1;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: layout.$spacing-xlarge;
 
-    color: colors.$foreground-light;
+    width: 100%;
+    max-width: layout.$content-max;
+    height: 100%;
 
-    background-color: colors.$primary-dark;
-    background-image: url("/assets/images/backgrounds/hardcover.svg");
-    box-shadow:
-        inset 0 -2px 2px colors.$shadow-dark,
-        0 2px 5px colors.$shadow-dark;
+    padding: layout.$spacing-large layout.$spacing-medium;
+    margin: 0 auto;
 
-    div.hero-content {
-        display: grid;
-        grid-template-columns: 1fr auto;
-        gap: layout.$spacing-xlarge;
+    div.hero-text {
+        padding: layout.$spacing-large 0;
+    }
 
-        width: 100%;
-        max-width: layout.$content-max;
-        height: 100%;
+    div.hero-cover {
+        min-height: 100%;
+        aspect-ratio: 0.85;
+    }
 
-        padding: layout.$spacing-large layout.$spacing-medium;
-        margin: 0 auto;
-        
-        div.hero-text {
-            padding: layout.$spacing-large 0;
-        }
+    h1 {
+        margin-top: 0;
+        font-size: calc(typography.$font-size-1 * 2);
+    }
 
-        div.hero-cover {
-            min-height: 100%;
-            aspect-ratio: 0.85;
-        }
-
-        h1 {
-            margin-top: 0;
-            font-size: calc(typography.$font-size-1 * 2);
-        }
-        
-        p {
-            margin: layout.$spacing-small 0;
-            font-family: typography.$font-family-header;
-            font-size: typography.$font-size-2;
-        }
+    p {
+        margin: layout.$spacing-small 0;
+        font-family: typography.$font-family-header;
+        font-size: typography.$font-size-2;
     }
 }
