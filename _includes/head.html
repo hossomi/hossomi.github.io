@@ -1,7 +1,19 @@
+{% comment %} 
+  Note: MUST be included within <head>
+  Set page stylesheet and title.
+
+  page:
+    title: Appended to page title if present.
+  site:
+    title: Page title.
+  
+  Files:
+    /index.css: Page stylesheet
+{% endcomment %}
 <meta charset="utf-8">
 <link rel="stylesheet" href="{{ '/index.css' | relative_url }}">
 {% if page.title %}
-    <title>{{ site.title }} | {{ page.title }}</title>
+  <title>{{ site.title }} | {{ page.title }}</title>
 {% else %}
-    <title>{{ site.title }}</title>
+  <title>{{ site.title }}</title>
 {% endif %}

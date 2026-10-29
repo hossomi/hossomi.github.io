@@ -1,9 +1,11 @@
-{% comment %} 
-  Inputs:
-    url: Picture URL
-    tilt: Angle to tilt picture
+{% comment %}
+  Picture in a polaroid photo frame.
+
+  include:
+    url: The picture URL
+    tilt: The polaroid tilt angle
 {% endcomment %}
 
-<div class="polaroid" style="transform: rotate({{ include.tilt | default: '0' }})">
+<div class="polaroid" style ="transform: rotate({{ include.tilt | default: '0' }})">
     <div class="picture" style="background-image: url({{ include.url }})"></div>
 </div>

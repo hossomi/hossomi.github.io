@@ -1,7 +1,8 @@
-{% comment %} 
-  Inputs:
-    title:
-    links:
+{% comment %}
+  Sidebar with the current page title and sections.
+  
+  page:
+    title: The sidebar title at the bottom.
 {% endcomment %}
 
 <aside>
@@ -11,6 +12,6 @@
       <li>Trabalho</li>
       <li>Projetos</li>
     </ul>
-    <span>{{ include.title }}</span>
+    <span>{{ page.title }}</span>
   </div>
 </aside>

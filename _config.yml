@@ -6,13 +6,15 @@ defaults:
   - scope:
       path: ""
     values:
-      title: Marcelo Hossomi
-      subtitle: Engenheiro de software. Artista amador. Apenas humano.
+      hero:
+        title: Marcelo Hossomi
+        subtitle: Engenheiro de software. Artista amador. Apenas humano.
       cover: /assets/images/profile-large.png
   - scope:
       type: en
     values:
-      subtitle: Software engineer. Amateur artist. Just human.
+      hero:
+        subtitle: Software engineer. Amateur artist. Just human.
 
 collections_dir: content
 collections:

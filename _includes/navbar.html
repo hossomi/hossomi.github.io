@@ -1,7 +1,16 @@
-{% comment %} 
-  Data files:
-    - tabs.yml
-    - {language}/tabs.yml
+{% comment %}
+  Navbar with tabs. URL and localized label comes from data files, matched by index.
+
+  page:
+    collection: The current page language.
+  site:
+    default_language: Default language for pages outside collections.
+    data:
+      tabs:
+        - url: Tab URL.
+      [language]:
+        tabs:
+          - label: Tab label.
 {% endcomment %}
 
 {% assign language = page.collection | default: site.default_language %}

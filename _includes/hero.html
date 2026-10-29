@@ -1,22 +1,28 @@
-{% comment %} 
-  Inputs:
-    title: The hero title (default: page.title, site.title).
-    subtitle: A paragraph below the title (default: page.subtitle).
-    cover: Image URL to display.
+{% comment %}
+  Header with title and picture.
+  
+  page:
+    hero:
+      title: The hero title.
+      subtitle: The hero subtitle.
+      cover: Image URL displayed on the right.
+
+    title: Default hero title.
+    subtitle: The hero subtitle.
 {% endcomment %}
 
-{% assign title = include.title | default: page.title | default: site.title %}
-{% assign subtitle = include.subtitle | default: page.subtitle | default: site.subitle %}
-{% assign cover = include.cover | default: page.cover %}
+{% assign title = page.hero.title | default: page.title %}
+{% assign subtitle = page.hero.subtitle | default: page.subtitle %}
+{% assign cover = page.cover %}
 
 <div class="hero">
-  <div class="hero-text">  
-    <h1>{{ title | markdownify | remove: '<p>' | remove: '</p>' }}</h1>
-      {{ subtitle | markdownify }}
+  <div class="hero-text">
+    <h1>{{ title }}</h1>
+    <p>{{ subtitle }}</p>
+  </div>
+  {% if cover %}
+    <div class="hero-cover">
+      {% include polaroid.html url = cover tilt = '5deg' %}
     </div>
-    {% if cover %}
-      <div class="hero-cover">
-        {% include polaroid.html url = cover tilt = '5deg'%}
-      </div>
-    {% endif %}
+  {% endif %}
 </div>

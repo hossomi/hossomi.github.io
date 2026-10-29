@@ -1,4 +1,16 @@
 {% comment %}
+  Topbar with language selection.
+  Clicking a language should redirect to the current page in its corresponding language.
+
+  page:
+    collection: The current page language.
+    url: The current page URL.
+  site:
+    default_language: Default language for pages outside collections.
+    data:
+      languages:
+        - collection: The language collection name.
+          label: The language label.
 {% endcomment %}
 
 {% assign current_language = page.collection | default: site.default_language %}
@@ -15,9 +27,9 @@
         {% endcomment %}
         {% if page.collection %}
           {% assign language_url = page.url | replace_first: page.collection, language.collection %}
-        {% else %}  
+        {% else %}
           {% assign language_url = language.collection | append: page.url %}
-        {% endif  %}
+        {% endif %}
         <a href="{{ language_url }}">{{ language.label }}</a>
       {% endif %}
     {% endfor %}
