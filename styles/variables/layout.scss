@@ -9,12 +9,12 @@ $spacing-medium: 1rem !default;
 $spacing-large: 2rem !default;
 $spacing-xlarge: 3rem !default;
 
-$gutter: $spacing-medium;
+$gutter: $spacing-xlarge;
 
-$sidebar-width: 12rem;
+$sidebar-width: 13rem;
 
 $nav-height: 3rem;
 $nav-tab-width: calc($sidebar-width - $gutter);
-$nav-tab-gap: $gutter;
+$nav-tab-gap: $spacing-medium;
 $nav-tab-tilt: 1.5deg;
 $nav-tab-tip: $spacing-small;

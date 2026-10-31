@@ -2,7 +2,8 @@
   "files.exclude": {
     "**/.jekyll-cache": true,
     "**/.bundle": true,
-    "vendor": true
+    "vendor": true,
+    "node_modules": true
   },
   "files.associations": {
     "**/_includes/*.html": "liquid",

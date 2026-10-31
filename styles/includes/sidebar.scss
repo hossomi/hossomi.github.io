@@ -1,21 +1,22 @@
 @use "variables/colors";
 @use "variables/layout";
 @use "variables/typography";
-@use "variables/mixins";
+@use "mixins/decoration";
 
 aside {
-    position: sticky;
+  position: sticky;
 
-    width: layout.$sidebar-width;
-    min-width: layout.$sidebar-width;
-    padding-left: layout.$spacing-medium;
-    margin-left: auto;
+  width: layout.$sidebar-width;
+  min-width: layout.$sidebar-width;
+  padding-left: layout.$gutter;
+  margin-left: auto;
 
-    filter: drop-shadow(0 2px 2px colors.$shadow-light);
+  filter: drop-shadow(0 2px 2px colors.$shadow-light);
 
-    div.sidebar-content {
-        @include mixins.page-marker;
-
-        padding: layout.$spacing-large layout.$spacing-small calc(layout.$spacing-small + layout.$nav-tab-tip)
-    }
+  div.sidebar-content {
+    @include decoration.page-marker;
+    padding: layout.$spacing-large layout.$spacing-small calc(layout.$spacing-small + layout.$nav-tab-tip);
+    color: colors.$foreground-main;
+    background-color: colors.$secondary-light;
+  }
 }

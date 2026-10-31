@@ -7,7 +7,7 @@ div.topbar {
     display: flex;
     max-width: layout.$content-max;
 
-    padding: layout.$spacing-small layout.$spacing-medium;
+    padding: layout.$spacing-small layout.$gutter;
     margin: 0 auto;
 
     div.topbar-languages {

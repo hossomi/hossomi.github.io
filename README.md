@@ -50,6 +50,7 @@ General rules:
 | `site.scss`               | Base style applied to all pages. MUST be agnostic of the page kind and contents. |
 | `includes/{include}.scss` | Style for specific include in `../_includes/{include}.html`.                     |
 | `layouts/{layout}.scss`   | Style for specific layout in `../_layouts/{layout}.html`.                        |
+| `mixins/`                 | Reusable and mixins.                                                             |
 | `variables/`              | Variable files. MUST NOT contain style definitions.                              |
 
 ### Languages

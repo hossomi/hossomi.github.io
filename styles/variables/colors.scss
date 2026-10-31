@@ -1,3 +1,5 @@
+@use "sass:meta";
+
 $primary-light: #EBEFE4;
 $primary-main: #658252;
 $primary-dark: #27341D;
@@ -23,3 +25,22 @@ $foreground-dark: $secondary-dark;
 $shadow-light: rgb(0 0 0 / 35%);
 $shadow-main: rgb(0 0 0 / 50%);
 $shadow-dark: rgb(0 0 0 / 65%);
+
+$all: (
+  "primary": ("light": $primary-light,
+    "main": $primary-main,
+    "dark": $primary-dark,
+    "accent": $primary-accent
+  ),
+  "secondary": (
+    "light": $secondary-light,
+    "main": $secondary-main,
+    "dark": $secondary-dark,
+    "accent": $secondary-accent
+  ),
+  "gray": (
+    "light": $gray-light,
+    "main": $gray-main,
+    "dark": $gray-dark
+  ),
+);

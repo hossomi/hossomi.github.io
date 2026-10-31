@@ -1,63 +1,53 @@
-@use "../variables/colors";
-@use "../variables/layout";
-@use "../variables/typography";
+@use "variables/colors";
+@use "variables/layout";
+@use "variables/typography";
+@use "mixins/decoration";
 
 header,
 footer {
-    color: colors.$foreground-light;
+  color: colors.$foreground-light;
 
-    background-color: colors.$primary-dark;
-    background-image: url("/assets/images/backgrounds/hardcover.svg");
+  background-color: colors.$primary-dark;
+  background-image: url("/assets/images/backgrounds/hardcover.svg");
 }
 
 header {
-    position: relative;
-    z-index: 2;
+  position: relative;
+  z-index: 2;
 
-    box-shadow:
-        inset 0 -2px 2px colors.$shadow-dark,
-        0 2px 4px colors.$shadow-dark;
+  box-shadow:
+    inset 0 -2px 2px colors.$shadow-dark,
+    0 2px 4px colors.$shadow-dark;
 }
 
 div.page {
-    position: relative;
-    z-index: 1;
+  position: relative;
+  z-index: 1;
 
-    display: flex;
+  display: flex;
+  flex-grow: 1;
+  gap: layout.$gutter;
+
+  padding-bottom: layout.$gutter;
+
+  background-color: colors.$background-main;
+  background-image: url("/assets/images/backgrounds/paper.svg");
+
+  box-shadow: 0 8px 16px colors.$shadow-dark;
+
+  div.page-body {
     flex-grow: 1;
-    gap: layout.$spacing-medium;
-    
-    padding-bottom: layout.$spacing-xlarge;
+    gap: layout.$gutter;
 
-    background-color: colors.$background-main;
-    background-image: url("/assets/images/backgrounds/paper.svg");
-    
-    box-shadow: 0 8px 16px colors.$shadow-dark;
+    // Body uses the remaining width after sidebar and gap
+    min-width: calc(layout.$content-small - layout.$sidebar-width - layout.$gutter);
+    max-width: calc(layout.$content-max - layout.$sidebar-width - layout.$gutter);
+    margin-right: auto;
 
-    div.page-body {
-        flex-grow: 1;
-        gap: layout.$spacing-medium;
-
-        // Body uses the remaining width after sidebar and gap
-        min-width: calc(layout.$content-small - layout.$sidebar-width - layout.$spacing-medium);
-        max-width: calc(layout.$content-max - layout.$sidebar-width - layout.$spacing-medium);
-        margin: 0 auto 0 0;
-
-        h1 {
-            text-align: center;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-        }
-
-        section {
-            width: 100%;
-            min-height: 20em;
-
-            div.content {
-                min-width: layout.$content-small;
-                max-width: layout.$content-max;
-                margin: 0 auto;
-            }
-        }
+    div.page-content {
+      h1 {
+        @include decoration.highlighter(colors.$primary-accent);
+      }
     }
+  }
 }

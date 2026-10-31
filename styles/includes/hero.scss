@@ -11,7 +11,7 @@ div.hero {
     max-width: layout.$content-max;
     height: 100%;
 
-    padding: layout.$spacing-large layout.$spacing-medium;
+    padding: layout.$spacing-large layout.$gutter;
     margin: 0 auto;
 
     div.hero-text {

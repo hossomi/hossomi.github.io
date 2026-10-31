@@ -1,48 +1,51 @@
 @use "variables/colors";
 @use "variables/layout";
 @use "variables/typography";
-@use "variables/mixins";
+@use "mixins/decoration";
 
 nav {
-    position: sticky;
-    height: layout.$nav-height;
+  position: sticky;
+  height: layout.$nav-height;
 
-    div.nav-content {
-        display: flex;
-        gap: layout.$nav-tab-gap;
-        justify-content: flex-end;
+  div.nav-content {
+    display: flex;
+    gap: layout.$nav-tab-gap;
+    justify-content: flex-end;
 
-        max-width: layout.$content-max;
+    max-width: layout.$content-max;
 
-        padding-right: layout.$spacing-medium;
-        margin: 0 auto;
+    padding-right: layout.$spacing-medium;
+    margin: 0 auto;
 
-        filter: drop-shadow(0 2px 2px colors.$shadow-light);
+    filter: drop-shadow(0 2px 2px colors.$shadow-light);
 
-        a {
-            @include mixins.page-marker;
+    a {
+      @include decoration.page-marker;
 
-            min-width: layout.$nav-tab-width;
+      min-width: layout.$nav-tab-width;
 
-            padding: layout.$spacing-medium layout.$spacing-small calc(layout.$spacing-small + layout.$nav-tab-tip);
-            margin-top: calc(-1 * layout.$spacing-small);
+      padding: layout.$spacing-medium layout.$spacing-small calc(layout.$spacing-small + layout.$nav-tab-tip);
+      margin-top: calc(-1 * layout.$spacing-small);
 
-            text-decoration: none;
+      color: colors.$foreground-main;
+      text-decoration: none;
 
-            transform-origin: top center;
-            transition: transform 0.15s;
+      background-color: colors.$secondary-light;
 
-            &:nth-child(odd) {
-                transform: rotate(layout.$nav-tab-tilt);
-            }
+      transform-origin: top center;
+      transition: transform 0.15s;
 
-            &:nth-child(even) {
-                transform: rotate(calc(-1 * layout.$nav-tab-tilt));
-            }
+      &:nth-child(odd) {
+        transform: rotate(layout.$nav-tab-tilt);
+      }
 
-            &:hover {
-                transform: translateY(layout.$spacing-xsmall) rotate(0);
-            }
-        }
+      &:nth-child(even) {
+        transform: rotate(calc(-1 * layout.$nav-tab-tilt));
+      }
+
+      &:hover {
+        transform: translateY(layout.$spacing-xsmall) rotate(0);
+      }
     }
+  }
 }
