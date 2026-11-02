@@ -9,11 +9,13 @@ layout: base
 </header>
 
 <div class="page">
-  {% include sidebar.html title='Início' %}
   <div class="page-body">
-    {% include navbar.html %}
-    <div class="page-content">
-      {{ content }}
+    {% include sidebar.html html=content %}
+    <div class="page-main">
+      {% include navbar.html %}
+      <div class="page-content">
+        {{ content | markdownify }}
+      </div>
     </div>
   </div>
 </div>  

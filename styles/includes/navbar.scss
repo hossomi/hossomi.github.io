@@ -5,11 +5,11 @@
 
 nav {
   position: sticky;
-  height: layout.$nav-height;
+  height: layout.$navbar-height;
 
-  div.nav-content {
+  div.navbar-content {
     display: flex;
-    gap: layout.$nav-tab-gap;
+    gap: layout.$navbar-tab-gap;
     justify-content: flex-end;
 
     max-width: layout.$content-max;
@@ -22,25 +22,20 @@ nav {
     a {
       @include decoration.page-marker;
 
-      min-width: layout.$nav-tab-width;
-
-      padding: layout.$spacing-medium layout.$spacing-small calc(layout.$spacing-small + layout.$nav-tab-tip);
+      min-width: layout.$navbar-tab-width;
       margin-top: calc(-1 * layout.$spacing-small);
 
-      color: colors.$foreground-main;
       text-decoration: none;
-
-      background-color: colors.$secondary-light;
 
       transform-origin: top center;
       transition: transform 0.15s;
 
       &:nth-child(odd) {
-        transform: rotate(layout.$nav-tab-tilt);
+        transform: rotate(layout.$navbar-tab-tilt);
       }
 
       &:nth-child(even) {
-        transform: rotate(calc(-1 * layout.$nav-tab-tilt));
+        transform: rotate(calc(-1 * layout.$navbar-tab-tilt));
       }
 
       &:hover {

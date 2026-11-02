@@ -26,9 +26,6 @@ div.page {
 
   display: flex;
   flex-grow: 1;
-  gap: layout.$gutter;
-
-  padding-bottom: layout.$gutter;
 
   background-color: colors.$background-main;
   background-image: url("/assets/images/backgrounds/paper.svg");
@@ -36,17 +33,22 @@ div.page {
   box-shadow: 0 8px 16px colors.$shadow-dark;
 
   div.page-body {
+    display: flex;
     flex-grow: 1;
     gap: layout.$gutter;
 
-    // Body uses the remaining width after sidebar and gap
-    min-width: calc(layout.$content-small - layout.$sidebar-width - layout.$gutter);
-    max-width: calc(layout.$content-max - layout.$sidebar-width - layout.$gutter);
-    margin-right: auto;
+    min-width: layout.$content-small;
+    max-width: layout.$content-max;
+    margin: 0 auto;
+    padding: 0 layout.$gutter;
 
-    div.page-content {
-      h1 {
-        @include decoration.highlighter(colors.$primary-accent);
+    div.page-main {
+      flex-grow: 1;
+
+      div.page-content {
+        h1 {
+          @include decoration.highlighter(colors.$primary-accent);
+        }
       }
     }
   }

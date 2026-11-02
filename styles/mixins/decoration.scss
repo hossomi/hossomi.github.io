@@ -4,39 +4,44 @@
 @use "variables/typography";
 
 @mixin page-marker {
-    font-family: typography.$font-family-header;
-    font-size: typography.$font-size-4;
-    text-align: center;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    
-    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - layout.$nav-tab-tip), 0 100%);
+  padding: layout.$spacing-medium layout.$spacing-small calc(layout.$spacing-small + layout.$navbar-tab-tip);
+
+  font-family: typography.$font-family-header;
+  font-size: typography.$font-size-4;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: colors.$foreground-main;
+
+  background-color: colors.$secondary-light;
+
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - layout.$navbar-tab-tip), 0 100%);
 }
 
 @mixin highlighter($color) {
-    $color-start: color.mix($color, #fff, 50%);
-    $color-main: color.mix($color, #fff, 30%);
-    $color-end: color.mix($color, #fff, 80%);
+  $color-start: color.mix($color, #fff, 50%);
+  $color-main: color.mix($color, #fff, 30%);
+  $color-end: color.mix($color, #fff, 80%);
 
-    position: relative;
-    
-    width: fit-content;
-    
-    &::after {
-        position: absolute;
-        right: -0.3em;
-        bottom: 0;
-        left: -0.3em;
+  position: relative;
 
-        height: 0.55em;
-        content: "";
+  width: fit-content;
 
-        background:
-            linear-gradient(90deg, $color-start, transparent 70%, transparent calc(100% - 0.3em), $color-end),
-            $color-main;
-        mix-blend-mode: multiply;
+  &::after {
+    position: absolute;
+    right: -0.3em;
+    bottom: 0;
+    left: -0.3em;
 
-        clip-path: polygon(0.1em 0, 100% 0, calc(100% - 0.1em) 100%, 0 100%);
-        transform: rotate(-1deg);
-    }
+    height: 0.55em;
+    content: "";
+
+    background:
+      linear-gradient(90deg, $color-start, transparent 70%, transparent calc(100% - 0.3em), $color-end),
+      $color-main;
+    mix-blend-mode: multiply;
+
+    clip-path: polygon(0.1em 0, 100% 0, calc(100% - 0.1em) 100%, 0 100%);
+    transform: rotate(-1deg);
+  }
 }

@@ -8,15 +8,27 @@ aside {
 
   width: layout.$sidebar-width;
   min-width: layout.$sidebar-width;
-  padding-left: layout.$gutter;
-  margin-left: auto;
 
   filter: drop-shadow(0 2px 2px colors.$shadow-light);
 
   div.sidebar-content {
-    @include decoration.page-marker;
-    padding: layout.$spacing-large layout.$spacing-small calc(layout.$spacing-small + layout.$nav-tab-tip);
     color: colors.$foreground-main;
     background-color: colors.$secondary-light;
+
+    ul {
+      margin: 0;
+      padding: layout.$spacing-large 0 0;
+
+      li {
+        font-size: typography.$font-size-4;
+        font-family: typography.$font-family-header;
+        text-align: center;
+        list-style: none;
+      }
+    }
+    
+  }
+  div.sidebar-title {
+    @include decoration.page-marker;
   }
 }

@@ -7,9 +7,9 @@
 @use "layouts/base";
 @use "layouts/page";
 
-@use "includes/nav";
+@use "includes/topbar";
+@use "includes/navbar";
+@use "includes/sidebar";
 @use "includes/footer";
 @use "includes/hero";
 @use "includes/polaroid";
-@use "includes/sidebar";
-@use "includes/topbar";

@@ -1,17 +1,26 @@
 {% comment %}
   Sidebar with the current page title and sections.
   
+  include:
+    html: The content.
   page:
     title: The sidebar title at the bottom.
 {% endcomment %}
 
+{% assign segments = include.html | strip | split: "<h1>" %}
+
 <aside>
   <div class="sidebar-content">
     <ul>
-      <li>Sobre</li>
-      <li>Trabalho</li>
-      <li>Projetos</li>
+      {% for segment in segments %}
+        {% if segment == "" %} {% continue %} {% endif %}
+        {% assign header = segment | strip | split: "</h1>" | first %}
+
+        <li>{{ header }}</li>
+      {% endfor %}
     </ul>
-    <span>{{ page.title }}</span>
+  </div>
+  <div class="sidebar-title">
+    {{ page.title }}
   </div>
 </aside>
