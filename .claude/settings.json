@@ -3,7 +3,9 @@
     "allow": [
       "Bash(rake test *)",
       "Bash(gem search *)",
-      "Bash(gem info *)"
+      "Bash(gem info *)",
+      "Bash(bundle exec *)",
+      "mcp__playwright__browser_*"
     ]
   }
 }

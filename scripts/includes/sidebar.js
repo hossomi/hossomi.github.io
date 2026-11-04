@@ -1,3 +1,12 @@
+/**
+ * SIDEBAR SCRIPTS
+ * Updates the sidebar on scroll to highlight the current section.
+ * See also:
+ *  - _includes/sidebar.html for the sidebar structure
+ *  - _layouts/page.html for the page content structure
+ */
+
+// Collect sidebar items and current page sections. Must match the sidebar and page content structures.
 const root = document.documentElement;
 const sidebarItems = Array.from(document.querySelectorAll("aside div.sidebar-content li"));
 const pageSections = Array.from(document.querySelectorAll("div.page-content section")).reverse();
