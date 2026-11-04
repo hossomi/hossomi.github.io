@@ -32,6 +32,7 @@ exclude:
   - package.json
   - package-lock.json
   - stylelint.config.mjs
+  - test
 
 sass:
   sass_dir: styles

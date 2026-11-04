@@ -1,3 +1,4 @@
+# Ruby
 .bundle
 vendor/bundle
 
@@ -8,5 +9,4 @@ _site
 .jekyll-metadata
 
 # NodeJS
-
 node_modules

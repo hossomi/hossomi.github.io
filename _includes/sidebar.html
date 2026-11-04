@@ -1,22 +1,20 @@
 {% comment %}
-  Sidebar with the current page title and sections.
-  
+  Sidebar with the current page title and links to its sections.
+  Marks the section in view as current while scrolling (see scripts/includes/sidebar.js).
+
   include:
     html: The content.
   page:
     title: The sidebar title at the bottom.
 {% endcomment %}
 
-{% assign segments = include.html | strip | split: "<h1>" %}
-
+{% assign sections = content | parse_html_sections %}
 <aside>
   <div class="sidebar-content">
     <ul>
-      {% for segment in segments %}
-        {% if segment == "" %} {% continue %} {% endif %}
-        {% assign header = segment | strip | split: "</h1>" | first %}
-
-        <li>{{ header }}</li>
+      {% for section in sections %}
+        {% unless section.title %} {% continue %} {% endunless %}
+        <li><a href="#{{ section.id }}">{{ section.title }}</a></li>
       {% endfor %}
     </ul>
   </div>

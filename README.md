@@ -30,6 +30,7 @@ The table below describes the general project structure that MUST be respected. 
 | `_data/{language}/`    | Data files per language.                                                                          |
 | `content/_{language}/` | Content pages per language.                                                                       |
 | `styles/`              | Styles. MAY contain variable files.                                                               |
+| `scripts/`             | Scripts.                                                                                          |
 | `assets/images/`       | Images. MAY contain subfolders to organize by category.                                           |
 | `assets/fonts/`        | Fonts.                                                                                            |
 | `.github/`             | Deployment workflows.                                                                             |
@@ -72,27 +73,22 @@ The site is built on Jekyll 4 and deployed to GitHub Pages using GitHub Actions.
 
 - Ruby (last tested with 3.4.7)
     - For development, [`rbenv`](https://github.com/rbenv/rbenv-installer#rbenv-installer) is recommended. Installing system dependencies may be needed.
-- NodeJS (for CSS linting only; last tested with 24.22.0)
+
+Start by executing `bundle install` to install project dependencies.
+
+### Dependencies
+
+The key dependencies of this project (included in [Gemfile](./Gemfile)):
+- [Rake](https://github.com/ruby/rake) to run tasks.
+- [Nokogiri](https://nokogiri.org) for HTML parsing.
+- [Minitest](https://minite.st) for testing.
+
+> ⚠️ Always execute commands with `bundle exec` to ensure the proper environment is used.
 
 ### Running
 
-To build the site:
 ```shell
-# Generate files at _site
-bundle exec jekyll build
+bundle exec rake start # Start local server
+bundle exec rake build # Build site
+bundle exec rake test  # Run tests
 ```
-
-To start a local server:
-```shell
-# Serve at http://localhost:4000
-bundle exec jekyll serve
-```
-
-### Linting
-
-To lint and CSS (always review changes):
-```shell
-npx stylelint "**/*.scss" --fix
-```
-
-> ⚠️ Always lint before comitting.

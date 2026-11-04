@@ -1,17 +1,20 @@
 {% comment %} 
   Note: MUST be included within <head>
-  Set page stylesheet and title.
+  Set page stylesheet, scripts and title.
 
   page:
     title: Appended to page title if present.
   site:
     title: Page title.
-  
+
   Files:
     /index.css: Page stylesheet
+    /scripts/includes/sidebar.js: Sidebar script
 {% endcomment %}
 <meta charset="utf-8">
 <link rel="stylesheet" href="{{ '/index.css' | relative_url }}">
+<script type="module" src="{{ '/scripts/includes/sidebar.js' | relative_url }}"></script>
+
 {% if page.title %}
   <title>{{ site.title }} | {{ page.title }}</title>
 {% else %}

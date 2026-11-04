@@ -4,7 +4,10 @@
 @use "mixins/decoration";
 
 aside {
+  // Stick to the top of the page
   position: sticky;
+  top: 0;
+  align-self: flex-start;
 
   width: layout.$sidebar-width;
   min-width: layout.$sidebar-width;
@@ -16,18 +19,41 @@ aside {
     background-color: colors.$secondary-light;
 
     ul {
-      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: layout.$spacing-xsmall;
+      align-items: center;
+
       padding: layout.$spacing-large 0 0;
+      margin: 0;
 
       li {
-        font-size: typography.$font-size-4;
         font-family: typography.$font-family-header;
-        text-align: center;
+        font-size: typography.$font-size-4;
+        color: colors.$foreground-dark;
+        
         list-style: none;
+
+        a {
+          color: inherit;
+          text-decoration: none;
+
+          &:hover {
+            color: colors.$foreground-main;
+          }
+        }
+
+        &.current {
+          color: colors.$foreground-main;
+
+          a {
+            @include decoration.highlighter(colors.$primary-accent);
+          }
+        }
       }
     }
-    
   }
+
   div.sidebar-title {
     @include decoration.page-marker;
   }

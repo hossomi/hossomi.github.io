@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rake test *)",
+      "Bash(gem search *)",
+      "Bash(gem info *)"
+    ]
+  }
+}
