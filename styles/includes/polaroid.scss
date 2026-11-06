@@ -1,9 +1,10 @@
 @use "variables/colors";
 @use "variables/layout";
 @use "variables/typography";
+@use "mixins/decoration";
 
 div.polaroid {
-    $shadow-color: rgb(30 30 30 / 100%);
+    @include decoration.hover-shadow();
 
     display: flex;
     flex-direction: column;
@@ -12,15 +13,12 @@ div.polaroid {
     padding: 5%;
     
     background: colors.$background-light;
-    box-shadow:
-        0 0 5px $shadow-color,
-        0 15px 15px -10px $shadow-color;
 
     .picture {
         aspect-ratio: 0.95;
         background-repeat: no-repeat;
         background-position: 50%;
         background-size: cover;
-        box-shadow: inset 0 0 10px -8px $shadow-color;
+        box-shadow: inset 0 0 10px -6px colors.$shadow-dark;
     }
 }

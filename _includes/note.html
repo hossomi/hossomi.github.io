@@ -1,0 +1,6 @@
+{% comment %}
+{% endcomment %}
+
+<div class="note {{ include.class }}" onclick="{{ include.onclick }}" style="transform: rotate({{ include.tilt | default: '0' }})">
+  {{ include.content }}
+</div>

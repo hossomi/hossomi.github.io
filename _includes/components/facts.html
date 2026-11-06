@@ -1,0 +1,11 @@
+
+{% withcontent note.html
+  tilt=include.tilt
+  class="facts" %}
+  
+  <h4>Curiosidade</h4>
+  <span onclick="updateFact(this)">🔄️</span>
+  <p data-facts="{{ site.data[page.collection].facts | jsonify | escape }}"></p>
+{% endwithcontent %}
+
+<script type="module" src="{{ '/scripts/includes/facts.js' | relative_url }}"></script>

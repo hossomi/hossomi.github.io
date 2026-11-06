@@ -1,0 +1,15 @@
+@use "variables/colors";
+@use "variables/layout";
+@use "variables/typography";
+
+section {
+  div.section-content {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: layout.$gutter;
+
+    div.section-side {
+      min-height: 100%;
+    }
+  }
+}

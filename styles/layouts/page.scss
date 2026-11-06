@@ -48,7 +48,9 @@ div.page {
       div.page-content {
         h1 {
           @include decoration.highlighter(colors.$primary-accent);
-
+        }
+        
+        section {
           // Keep headers below the sticky navbar when jumping to them
           scroll-margin-top: layout.$navbar-height;
         }

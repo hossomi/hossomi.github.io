@@ -1,0 +1,13 @@
+{% comment %}
+  A page section. It will appear in the sidebar if an ID and a title are given.
+  
+  include:
+    id: Used by the sidebar links. Default is a slugified title.
+    title: Title at the top of the section and in the sidebar links.
+    content: The section content.
+{% endcomment %}
+
+<section id="{{ include.id | default: include.title | slugify }}">
+  <h1>{{ include.title }}</h1>
+  {{ include.content | markdownify }}
+</section>

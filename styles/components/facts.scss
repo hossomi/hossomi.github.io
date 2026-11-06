@@ -1,0 +1,22 @@
+@use "variables/typography";
+
+div.note.facts {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-content: start;
+  
+  > h4 {
+    margin-top: 0
+  }
+  
+  > span {
+    cursor: pointer;
+    user-select: none;
+  }
+  
+  > p {
+    grid-column: 1 / -1;
+    margin: 0;
+    overflow-y: auto;
+  }
+}

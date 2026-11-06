@@ -1,6 +1,6 @@
 require 'minitest/autorun'
 require 'jekyll'
-require_relative '../_plugins/filters'
+require_relative '../../_plugins/filters'
 
 class CustomFiltersTest < Minitest::Test
   include Jekyll::CustomFilters

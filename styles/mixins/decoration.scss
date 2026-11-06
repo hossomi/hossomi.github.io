@@ -3,6 +3,11 @@
 @use "variables/layout";
 @use "variables/typography";
 
+@mixin hover-shadow {
+    filter: drop-shadow(0 2px 2px colors.$shadow-light);
+    box-shadow: 0 15px 15px -15px colors.$shadow-light;
+}
+
 @mixin page-marker {
   padding: layout.$spacing-medium layout.$spacing-small calc(layout.$spacing-small + layout.$navbar-tab-tip);
 
@@ -43,5 +48,21 @@
 
     clip-path: polygon(0.1em 0, 100% 0, calc(100% - 0.1em) 100%, 0 100%);
     transform: rotate(-1deg);
+  }
+}
+
+@mixin tape() {
+  &::before {
+    $height: 2rem;
+    position: absolute;
+    top: -1rem;
+    left: 25%;
+
+    width: 50%;
+    height: 2rem;
+    content: "";
+
+    background: rgba(255, 255, 200, 0.4);
+    mix-blend-mode: multiply;
   }
 }
