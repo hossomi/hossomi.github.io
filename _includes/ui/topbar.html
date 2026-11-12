@@ -8,7 +8,7 @@
   site:
     default_language: Default language for pages outside collections.
     data:
-      languages:
+      ui.topbar.languages[]:
         - collection: The language collection name.
           label: The language label.
 {% endcomment %}
@@ -17,7 +17,7 @@
 
 <div class="topbar">
   <div class="topbar-languages">
-    {% for language in site.data.languages %}
+    {% for language in site.data.ui.topbar.languages %}
       {% unless forloop.first %}-{% endunless %}
       {% if language.collection == current_language %}
         <span>{{ language.label }}</span>

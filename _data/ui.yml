@@ -1,0 +1,13 @@
+navbar:
+  tabs:
+    - url: index
+    - url: about
+    - url: work
+    - url: projects
+
+topbar:
+  languages:
+    - collection: pt
+      label: Português
+    - collection: en
+      label: English

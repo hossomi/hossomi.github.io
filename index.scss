@@ -12,15 +12,16 @@
 @use "layouts/page";
 @use "layouts/index";
 
-@use "includes/topbar";
-@use "includes/navbar";
-@use "includes/sidebar";
-@use "includes/footer";
-@use "includes/hero";
-@use "includes/polaroid";
-@use "includes/card";
-@use "includes/stamp";
+@use "ui/topbar";
+@use "ui/navbar";
+@use "ui/sidebar";
+@use "ui/footer";
+@use "ui/hero";
 
-@use "components/facts";
-@use "components/jobs";
-@use "components/skills";
+@use "components/polaroid";
+@use "components/card";
+@use "components/stamp";
+
+@use "widgets/facts";
+@use "widgets/jobs";
+@use "widgets/skills";

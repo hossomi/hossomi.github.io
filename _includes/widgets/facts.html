@@ -1,0 +1,29 @@
+{% comment %}
+  Card with fun facts.
+
+  include:
+    tilt: Card tilt angle.
+  site.data:
+    [locale]:
+      widgets.facts:
+        title: Card title.
+        items: List of facts to cycle through.
+
+  scripts:
+    widgets/facts.js
+{% endcomment %}
+
+{% assign locale = page.collection | default: site.default_language %}
+{% assign local_data = site.data[locale] %}
+
+{% withcontent components/card.html
+  title=local_data.widgets.facts.title
+  icon="🔄️"
+  onclick="updateFact(this)"
+  tilt=include.tilt
+  class="facts" %}
+  
+  <p data-facts="{{ local_data.widgets.facts.items | jsonify | escape }}"></p>
+{% endwithcontent %}
+
+<script type="module" src="{{ '/scripts/widgets/facts.js' | relative_url }}"></script>

@@ -1,3 +1,8 @@
+facts:
+  title: Fun fact
+  items:
+    - Here's a fact
+
 jobs:
   title: Last jobs
 

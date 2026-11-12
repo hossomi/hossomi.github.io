@@ -3,9 +3,6 @@ layout: page
 title: Início
 ---
 
-
-<script type="module" src="{{ '/scripts/includes/facts.js' | relative_url }}"></script>
-
 <section id="welcome">
   <h1>Bem vindo!</h1>
   <p>
@@ -29,7 +26,7 @@ title: Início
       </p>
     </div>
     <div class="section-side">
-      {% include components/facts.html tilt="2deg" %}
+      {% include widgets/facts.html tilt="2deg" %}
     </div>
   </div>
 </section>
@@ -45,10 +42,10 @@ title: Início
       <p>
         Trabalhei mais de 10 anos com Java e Spring Boot, mas também trabalho com Python, C#, Javascript e Typescript. A linguagem dificilmente é um obstáculo :)
       </p>
-      {% include components/skills.html %}
+      {% include widgets/skills.html %}
     </div>
     <div class="section-side">
-      {% include components/jobs.html tilt="-3deg" %}
+      {% include widgets/jobs.html tilt="-3deg" %}
     </div>
   </div>
 </section>

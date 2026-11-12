@@ -1,9 +1,12 @@
 {% comment %}
   Sidebar with the current page title and links to its sections.
-  See also: scripts/includes/sidebar.js
+  See also: scripts/ui/sidebar.js
 
   page:
     title: The sidebar title at the bottom.
+
+  scripts:
+    ui/sidebar.js
 {% endcomment %}
 
 {% assign sections = content | parse_html_sections %}
@@ -16,7 +19,9 @@
       {% endfor %}
     </ul>
   </div>
-  <div class="sidebar-title">
+  <div class="sidebar-title"> 
     {{ page.title }}
   </div>
 </aside>
+
+<script type="module" src="{{ '/scripts/ui/sidebar.js' | relative_url }}"></script>

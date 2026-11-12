@@ -6,10 +6,10 @@
   site:
     default_language: Default language for pages outside collections.
     data:
-      tabs:
+      ui.navbar.tabs[]:
         - url: Tab URL.
       [language]:
-        tabs:
+        ui.navbar.tabs[]:
           - label: Tab label.
 {% endcomment %}
 
@@ -18,7 +18,7 @@
 
 <nav>
   <div class="navbar-content">
-    {% for tab in site.data.tabs %}      
+    {% for tab in site.data.ui.navbar.tabs %}    
       {% comment %}
         The site home page sits outside a collection, so must check it.
       {% endcomment %}
@@ -27,7 +27,7 @@
       {% else %}  
         {% assign tab_url = language | append: "/" | append: tab.url %}
       {% endif  %}
-      {% assign tab_local = local.tabs[forloop.index0] %}
+      {% assign tab_local = local.ui.navbar.tabs[forloop.index0] %}
       
       <a href="{{ tab_url }}">{{ tab_local.label }}</a>
     {% endfor %}

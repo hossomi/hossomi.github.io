@@ -8,15 +8,15 @@
       resume.work[]:
         - name: The company name
           startDate: The job start date (yyyy-mm)
-      components.jobs:
+      widgets.jobs:
         title: The card title.
 {% endcomment %}
 
 {% assign locale = page.collection | default: site.default_language %}
 {% assign local_data=site.data[locale] %}
-{% assign title=local_data.components.jobs.title %}
+{% assign title=local_data.widgets.jobs.title %}
 
-{% withcontent card.html
+{% withcontent components/card.html
   title=title
   tilt=include.tilt
   type="lined"

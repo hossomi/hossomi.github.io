@@ -1,7 +1,22 @@
+---
+# Base HTML document wrapping the content.
+#
+# page:
+#   title: Appended to page title if present.
+# site:
+#   title: Page title.
+---
 <!doctype html>
-<html lang="{{ page.collection | default: 'pt' }}">
+<html lang="{{ page.collection | default: site.default_language }}">
   <head>
-    {% include head.html %}
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="{{ '/index.css' | relative_url }}">
+
+    {% if page.title %}
+      <title>{{ site.title }} | {{ page.title }}</title>
+    {% else %}
+      <title>{{ site.title }}</title>
+    {% endif %}
   </head>
 
   <body>

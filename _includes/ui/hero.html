@@ -5,15 +5,16 @@
     hero:
       title: The hero title.
       subtitle: The hero subtitle.
-      cover: Image URL displayed on the right.
-
+      cover: The image displayed on the right.
+      
     title: Default hero title.
-    subtitle: The hero subtitle.
+    subtitle: Default hero subtitle.
+    cover: Default hero image.
 {% endcomment %}
 
 {% assign title = page.hero.title | default: page.title %}
 {% assign subtitle = page.hero.subtitle | default: page.subtitle %}
-{% assign cover = page.cover %}
+{% assign cover = page.hero.cover | default: page.cover %}
 
 <div class="hero">
   <div class="hero-text">
@@ -22,7 +23,7 @@
   </div>
   {% if cover %}
     <div class="hero-cover">
-      {% include polaroid.html url = cover tilt = '5deg' %}
+      {% include components/polaroid.html url = cover tilt = '5deg' %}
     </div>
   {% endif %}
 </div>

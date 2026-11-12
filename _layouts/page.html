@@ -1,18 +1,25 @@
 ---
 layout: base
-# See also: hero.html
+# Page with header, sidebar, navbar and footer around the content.
+#
+# includes:
+#   ui/topbar.html
+#   ui/hero.html
+#   ui/sidebar.html
+#   ui/navbar.html
+#   ui/footer.html
 ---
 
 <header>
-  {% include topbar.html %}
-  {% include hero.html %}
+  {% include ui/topbar.html %}
+  {% include ui/hero.html %}
 </header>
 
 <div class="page">
   <div class="page-body">
-    {% include sidebar.html html=content %}
+    {% include ui/sidebar.html %}
     <div class="page-main">
-      {% include navbar.html %}
+      {% include ui/navbar.html %}
       <div class="page-content">
         {{ content | markdownify }}
       </div>
@@ -21,5 +28,5 @@ layout: base
 </div>  
 
 <footer>
-  {% include footer.html %}
+  {% include ui/footer.html %}
 </footer>

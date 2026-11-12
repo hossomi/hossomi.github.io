@@ -2,7 +2,7 @@
  * SIDEBAR SCRIPTS
  * Updates the sidebar on scroll to highlight the current section.
  * See also:
- *  - _includes/sidebar.html for the sidebar structure
+ *  - _includes/ui/sidebar.html for the sidebar structure
  *  - _layouts/page.html for the page content structure
  */
 

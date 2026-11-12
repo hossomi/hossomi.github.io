@@ -29,10 +29,7 @@ excerpt_separator: ""
 
 exclude:
   - README.md
-  - package.json
-  - package-lock.json
-  - stylelint.config.mjs
-  - test
+  - tests
 
 sass:
   sass_dir: styles

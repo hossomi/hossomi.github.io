@@ -2,23 +2,24 @@
   Display keywords from each skill in the resume as stamps.
 
   site.data:
-    components.skills:
+    widgets.skills:
       samples: Number of skills to select from the resume.
       level_samples[]: Number of keywords to sample from a skill of given level (lower to higher).
     [locale]:
       resume.skills[]:
-        - keywords: List of keywords to display.
-      components.skills:
+        - level: Skill level.
+          keywords: List of keywords to display.
+      widgets.skills:
         levels[]: List of level names in order of proficiency (lower to higher). Must match the names in the resume.
 {% endcomment %}
 
 {% assign locale     = page.collection | default: site.default_language %}
 {% assign local_data = site.data[locale] %}
 
-{% assign skill_samples = site.data.components.skills.samples | default: 3 %}
-{% assign level_samples = site.data.components.skills.level_samples %}
+{% assign skill_samples = site.data.widgets.skills.samples | default: 3 %}
+{% assign level_samples = site.data.widgets.skills.level_samples %}
 {% assign skills        = local_data.resume.skills %}
-{% assign skill_levels  = local_data.components.skills.levels %}
+{% assign skill_levels  = local_data.widgets.skills.levels %}
 
 {% assign colors = "primary-accent secondary-accent gray-dark" | split: " "%}
 {% assign shapes = "circle square" | split: " "%}
@@ -48,7 +49,7 @@
       {% assign tilt = tilts | sample %}
       {% assign shape = shapes | sample %}
       <li>
-        {% withcontent stamp.html
+        {% withcontent components/stamp.html
           icon = icon
           color = color
           shape = shape
