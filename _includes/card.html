@@ -1,0 +1,30 @@
+{% comment %}
+  Taped paper card.
+
+  include:
+    title: The card title.
+    icon: The card icon.
+    content: The card content.
+    type: The card type (plain, lined).
+    tilt: The card tilt angle.
+    class: Additional classes for the main container.
+    onclick: Action to execute when the icon is clicked.
+{% endcomment %}
+
+<div class="card {{ include.type | default: 'plain' }} {{ include.class }}"
+  style="
+    {% if include.tilt %}--tilt: {{ include.tilt }};{% endif %}
+  ">
+
+  {% if include.title %}
+    <h4>{{ include.title }}</h4>
+  {% endif %}
+
+  {% if include.icon %}
+    <div class="card-icon" onclick="{{ include.onclick }}">{{ include.icon }}</div>
+  {% endif %}
+
+  <div class="card-content">
+    {{ include.content }}
+  </div>
+</div>

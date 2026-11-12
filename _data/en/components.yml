@@ -1,0 +1,8 @@
+jobs:
+  title: Last jobs
+
+skills:
+  levels: [Competent, Proficient, Expert]
+
+languages:
+  levels: [Conversational, Professional, Fluent, Native]

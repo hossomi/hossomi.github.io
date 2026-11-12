@@ -1,0 +1,19 @@
+{% comment %}
+  Ink stamp with an icon and a text. Always square, shrinks icon and text to fit.
+
+  include:
+    icon: The icon URL (SVG used as mask, drawn with the stamp color).
+    content: The stamp text.
+    shape: The stamp shape (circle, square).
+    color: The stamp color (any CSS color).
+    class: Additional classes for the main container.
+{% endcomment %}
+
+<div class="stamp {{ include.shape | default: 'circle' }} {{ include.class }}"
+  style="
+    {% if include.icon %}--icon: url('{{ include.icon }}');{% endif %}
+    {% if include.color %}--color: {{ include.color | to_css_color }};{% endif %}
+    {% if include.tilt %}--tilt: {{ include.tilt }};{% endif %}
+  ">
+  <div>{{ include.content }}</div>
+</div>

@@ -1,6 +1,10 @@
 ---
 ---
 
+@use "variables/colors" with (
+  $color-prefix: "{{ site.css_color.prefix | default: 'color' }}"
+);
+
 @use "fonts";
 @use "site";
 
@@ -14,6 +18,9 @@
 @use "includes/footer";
 @use "includes/hero";
 @use "includes/polaroid";
-@use "includes/note";
+@use "includes/card";
+@use "includes/stamp";
 
 @use "components/facts";
+@use "components/jobs";
+@use "components/skills";

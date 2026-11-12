@@ -12,7 +12,7 @@ $secondary-accent: #C96E63;
 
 $gray-light: #f0f0f0;
 $gray-main: #A0A0A0;
-$gray-dark: #101010;
+$gray-dark: #606060;
 
 $background-light: #FAF7F2;
 $background-main: #F2ECE4;
@@ -27,7 +27,8 @@ $shadow-main: rgb(0 0 0 / 50%);
 $shadow-dark: rgb(0 0 0 / 65%);
 
 $all: (
-  "primary": ("light": $primary-light,
+  "primary": (
+    "light": $primary-light,
     "main": $primary-main,
     "dark": $primary-dark,
     "accent": $primary-accent
@@ -44,3 +45,5 @@ $all: (
     "dark": $gray-dark
   ),
 );
+
+$color-prefix: "color" !default;

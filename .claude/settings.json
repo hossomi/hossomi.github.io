@@ -5,7 +5,8 @@
       "Bash(gem search *)",
       "Bash(gem info *)",
       "Bash(bundle exec *)",
-      "mcp__playwright__browser_*"
+      "mcp__playwright__browser_*",
+      "Bash(curl -sI http://localhost:4000)"
     ]
   }
 }

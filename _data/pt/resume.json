@@ -1,0 +1,178 @@
+{
+  "basics": {
+    "name": "Marcelo Yukio Bressan Hossomi",
+    "label": "Desenvolvedor de software",
+    "url": "https://hossomi.github.io",
+    "summary": "Mais de 10 anos de experiência entregando softwares distribuídos, escaláveis e resilientes. De Curitiba para produção em qualquer parte do mundo!",
+    "location": {
+      "countryCode": "BR",
+      "region": "Paraná",
+      "city": "Curitiba"
+    },
+    "profiles": [
+      {
+        "network": "Linkedin",
+        "username": "marcelohossomi",
+        "url": "https://linkedin.com/in/marcelohossomi/"
+      },
+      {
+        "network": "GitHub",
+        "username": "hossomi",
+        "url": "https://github.com/hossomi"
+      }
+    ]
+  },
+  "objective": "Procurando oportunidades para me desenvolver como arquiteto de software.",
+  "work": [
+    {
+      "name": "BaxEnergy",
+      "location": {
+        "countryCode": "IT",
+        "region": "Sicília"
+      },
+      "description": "Soluções digitais para o setor de energia",
+      "position": "Desenvolvedor de software sênior (remoto)",
+      "url": "https://www.baxenergy.com",
+      "startDate": "2025-04",
+      "endDate": "2026-10",
+      "summary": "Desenvolvimento da plataforma Energy Studio Pro (ESP): funcionalidades, integrações com dispositivos e modernização da tecnologia.",
+      "highlights": [
+        "Desenvolvi integrações com diversos dispositivos de energia solar, eólica e hidrelétrica utilizando protocolos de aplicação e de automação industrial, como OPC UA.",
+        "Liderei a integração de OpenTelemetry com SigNoz em serviços legados, centralizando a observabilidade de todos os ambientes.",
+        "Migrei 100+ pipelines de CI/CD de Azure DevOps para GitHub Actions utilizando workflows compartilhados e scripts em Python, padronizando operações e reduzindo trabalho manual.",
+        "Apresentei seminários técnicos nos encontros presenciais anuais na Itália."
+      ],
+      "keywords": ["Energia", "C#", ".NET", "Observabilidade", "OpenTelemetry", "SigNoz", "DevOps", "CI/CD", "GitHub Actions"]
+    },
+    {
+      "name": "Encora: Naehas",
+      "location": {
+        "countryCode": "US",
+        "region": "Califórnia"
+      },
+      "description": "Soluções digitais para instituições financeiras",
+      "position": "Desenvolvedor de software sênior (consultor, remoto)",
+      "url": "https://www.naehas.com",
+      "startDate": "2024-05",
+      "endDate": "2025-04",
+      "summary": "Consultoria pela Encora. Desenvolvimento da plataforma Naehas: funcionalidades e melhorias de desempenho e arquitetura.",
+      "highlights": [
+        "Identifiquei e otimizei código legado ineficiente, reduzindo a duração de processos centrais de dias para horas.",
+        "Contribuí para a transição de monolito para microsserviços, identificando os domínios e seus processos principais."
+      ],
+      "keywords": ["Fintech", "Java", "Spring Boot", "Microsserviços"]
+    },
+    {
+      "name": "Encora: Bandwidth",
+      "location": {
+        "countryCode": "US",
+        "region": "Carolina do Norte"
+      },
+      "description": "Plataforma de comunicações como serviço (CPaaS)",
+      "position": "Desenvolvedor de software sênior (consultor, remoto)",
+      "url": "https://www.bandwidth.com",
+      "startDate": "2019-04",
+      "endDate": "2024-05",
+      "summary": "Consultoria pela Encora. Desenvolvimento da plataforma de voz programável baseada em microsserviços: funcionalidades, integrações, demonstrações para stakeholders e modernização da tecnologia.",
+      "highlights": [
+        "Contribuí para o desempenho e escalabilidade da plataforma, permitindo sustentar até 200 chamadas/segundo durante horários de pico.",
+        "Desenvolvi uma solução unificada de testes E2E e monitoramento da plataforma utilizando Java e React, aumentando a adoção de testes e a confiança nos lançamentos. Essa solução tornou-se referência interna.",
+        "Desenvolvi a funcionalidade de streaming de mídia, possibilitando a integração com serviços externos de processamento de mídia e atraindo novos clientes.",
+        "Desenvolvi a funcionalidade de enfileiramento de chamadas, evitando perda de chamadas de clientes.",
+        "Refatorei o código de tratamento de SIP, centralizando e simplificando operações e facilitando o desenvolvimento de funcionalidades dependentes.",
+        "Implementei métricas na plataforma utilizando Prometheus, inicialmente disponibilizadas em Grafana e posteriormente em Datadog. Criei dashboards utilizando Terraform para visualizar as principais métricas.",
+        "Liderei a migração de OpenShift e Jenkins para AWS ECS, AWS CloudFormation e GitHub Actions com deployments automatizados.",
+        "Treinei novos membros da equipe presencialmente na Índia."
+      ],
+      "keywords": ["Telecom", "Java", "Spring Boot", "VoIP", "SIP", "Web API", "Microsserviços", "AWS", "GitHub Actions", "Observabilidade"]
+    },
+    {
+      "name": "Encora: BT",
+      "location": {
+        "countryCode": "GB",
+        "region": "Londres"
+      },
+      "description": "Empresa de telecomunicações",
+      "position": "Desenvolvedor de software (consultor)",
+      "url": "https://www.bt.com",
+      "startDate": "2015-12",
+      "endDate": "2019-04",
+      "summary": "Consultoria pela Encora. Desenvolvimento de plataformas de integração com serviços de telecomunicações.",
+      "highlights": [
+        "Liderei a reimplementação de um serviço legado sem acesso ao código fonte, investigando e documentando as funcionalidades por engenharia reversa.",
+        "Refatorei completamente um serviço predominantemente CRUD para substituir Apache Camel por Spring Boot, reduzindo código repetitivo e complexidade. A maioria das integrações foi reduzidas a apenas algumas linhas de código.",
+        "Introduzi Apache Kafka para escalar uma integração, aumentando o processamento de requisições em 20%."
+      ],
+      "keywords": ["Telecom", "Java", "Spring Boot", "Web API", "Kafka"]
+    }
+  ],
+  "volunteer": [],
+  "education": [
+    {
+      "institution": "Universidade de São Paulo",
+      "area": "Engenharia de computação",
+      "studyType": "Graduação",
+      "startDate": "2010-01",
+      "endDate": "2016-01"
+    },
+    {
+      "institution": "Instituto de Tecnologia de Shibaura",
+      "area": "Engenharia de computação",
+      "studyType": "Intercâmbio internacional",
+      "startDate": "2014-04",
+      "endDate": "2015-04"
+    }
+  ],
+  "awards": [],
+  "certificates": [
+    {
+      "name": "AWS Certified Solutions Architect - Associate",
+      "date": "2024-05-10",
+      "expiryDate": "2027-05-10",
+      "issuer": "Amazon Web Services",
+      "url": "https://cp.certmetrics.com/amazon/en/public/verify/credential/8204658cd4fc4efbabeebda8dd73d049",
+      "credentialId": "8204658cd4fc4efbabeebda8dd73d049",
+      "summary": "Sistemas distribuídos na AWS"
+    }
+  ],
+  "publications": [],
+  "skills": [
+    {
+      "name": "Backend",
+      "level": "Especialista",
+      "keywords": ["Java", "Spring Boot", "Web API", "Hibernate", "C#", ".NET", "Python"]
+    },
+    {
+      "name": "DevOps",
+      "level": "Proficiente",
+      "keywords": ["Docker", "CI/CD", "GitHub Actions", "Terraform"]
+    },
+    {
+      "name": "Nuvem",
+      "level": "Proficiente",
+      "keywords": ["AWS", "AWS EC2", "AWS ECS", "AWS S3", "AWS SQS", "AWS CloudFormation"]
+    },
+    {
+      "name": "Observabilidade",
+      "level": "Proficiente",
+      "keywords": ["OpenTelemetry", "Datadog", "AWS CloudWatch", "SigNoz"]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Português brasileiro",
+      "fluency": "Nativo"
+    },
+    {
+      "language": "Inglês",
+      "fluency": "Fluente"
+    },
+    {
+      "language": "Japonês",
+      "fluency": "Conversacional"
+    }
+  ],
+  "interests": [],
+  "references": [],
+  "projects": []
+}

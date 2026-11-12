@@ -1,0 +1,56 @@
+@use "sass:color";
+@use "variables/colors";
+@use "variables/layout";
+@use "variables/typography";
+@use "mixins/decoration";
+
+div.card {
+  @include decoration.tape();
+  @include decoration.hover-shadow();
+
+  width: 15rem;
+  aspect-ratio: 1.6;
+
+  padding: layout.$spacing-small;
+
+  background: colors.$secondary-light;
+
+  transform: rotate(var(--tilt, 0deg));
+
+  > h4 {
+    margin-top: 0
+  }
+  
+  > div.card-icon {
+    cursor: pointer;
+    user-select: none;
+  }
+  
+  > div.card-content {
+    grid-column: 1 / -1;
+    margin: 0;
+    overflow-y: auto;
+  }
+
+  // STYLES
+  
+  &.lined {
+    $line-height: 1.75rem;
+    $line-offset: calc($line-height * 0.25);
+    $line-position: calc($line-height - 1px);
+    $line-color: color.mix(colors.$secondary-light, colors.$gray-dark, 75%);
+    $background-color: color.mix(colors.$secondary-light, colors.$gray-light, 50%);
+
+    * {
+      margin: 0;
+      line-height: $line-height;
+    }
+
+    background:
+      repeating-linear-gradient(
+        transparent 0 $line-position,
+        $line-color $line-position $line-height
+      ) 0 $line-offset,
+      $background-color
+  }
+}

@@ -1,0 +1,61 @@
+{% comment %}
+  Display keywords from each skill in the resume as stamps.
+
+  site.data:
+    components.skills:
+      samples: Number of skills to select from the resume.
+      level_samples[]: Number of keywords to sample from a skill of given level (lower to higher).
+    [locale]:
+      resume.skills[]:
+        - keywords: List of keywords to display.
+      components.skills:
+        levels[]: List of level names in order of proficiency (lower to higher). Must match the names in the resume.
+{% endcomment %}
+
+{% assign locale     = page.collection | default: site.default_language %}
+{% assign local_data = site.data[locale] %}
+
+{% assign skill_samples = site.data.components.skills.samples | default: 3 %}
+{% assign level_samples = site.data.components.skills.level_samples %}
+{% assign skills        = local_data.resume.skills %}
+{% assign skill_levels  = local_data.components.skills.levels %}
+
+{% assign colors = "primary-accent secondary-accent gray-dark" | split: " "%}
+{% assign shapes = "circle square" | split: " "%}
+{% assign tilts  = "-5deg 0 5deg" | split: " " %}
+
+<ul class="skills">
+  {% for skill in skills limit: skill_samples %}
+
+    {% comment %}
+      Find number of keywords to sample by matching the skill level
+    {% endcomment %}
+    {% assign keyword_samples = 1 %}
+    {% for skill_level in skill_levels %}
+      {% if skill.level == skill_level %}
+        {% assign keyword_samples = level_samples[forloop.index0] | default: 1 %}
+      {% endif %}
+    {% endfor %}
+    
+    {% comment %}
+      Determine color for current skill
+    {% endcomment %}
+    {% assign color_index = forloop.index0 | modulo: colors.size %}
+    {% assign color = colors[color_index] %}
+    
+    {% for keyword in skill.keywords limit: keyword_samples %}
+      {% assign icon = keyword | slugify | prepend: "/assets/images/skills/" | append: ".svg" | relative_url %}
+      {% assign tilt = tilts | sample %}
+      {% assign shape = shapes | sample %}
+      <li>
+        {% withcontent stamp.html
+          icon = icon
+          color = color
+          shape = shape
+          tilt = tilt %}
+          {{ keyword }}
+        {% endwithcontent %}
+      </li>
+    {% endfor %}
+  {% endfor %}
+</ul>

@@ -1,0 +1,30 @@
+{% comment %}
+  Card with latest jobs.
+
+  include:
+    tilt: Card tilt angle.
+  site.data:
+    [locale]:
+      resume.work[]:
+        - name: The company name
+          startDate: The job start date (yyyy-mm)
+      components.jobs:
+        title: The card title.
+{% endcomment %}
+
+{% assign locale = page.collection | default: site.default_language %}
+{% assign local_data=site.data[locale] %}
+{% assign title=local_data.components.jobs.title %}
+
+{% withcontent card.html
+  title=title
+  tilt=include.tilt
+  type="lined"
+  class="jobs" %}
+
+  <ul>
+    {% for job in local_data.resume.work limit: 5 %}
+      <li>{{ job.name }} <span>{{ job.startDate | append: "-01" | date: "%m/%Y" }}</span></li>
+    {% endfor %}
+  </ul>
+{% endwithcontent %}

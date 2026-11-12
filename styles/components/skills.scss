@@ -1,0 +1,22 @@
+@use "sass:math";
+@use "variables/layout";
+
+// Tilt is picked randomly at build time for each stamp position
+$stamp-count: 5;
+$stamp-max-tilt: 4deg;
+
+ul.skills {
+  display: flex;
+  gap: layout.$spacing-medium;
+
+  margin: layout.$spacing-large 0;
+  padding: layout.$spacing-small;
+
+  list-style: none;
+
+  > li {
+    flex: 1;
+    min-width: 0;
+    max-width: 20%;
+  }
+}

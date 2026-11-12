@@ -3,7 +3,7 @@ var currentFactIndex = -1;
 
 function updateFact(handle) {
   let container = handle.closest('div.facts');
-  let content = container.querySelector('p');
+  let content = container.querySelector('p[data-facts]');
   let facts = JSON.parse(content.dataset.facts);
   
   currentFactIndex = currentFactIndex == -1

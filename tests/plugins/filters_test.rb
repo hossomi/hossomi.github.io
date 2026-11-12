@@ -33,7 +33,46 @@ class CustomFiltersTest < Minitest::Test
       }])
   end
 
+  def test_css_color_custom_property
+    assert_equal('var(--color-primary-accent)', _render_css_color('--color-primary-accent'))
+  end
+
+  def test_css_color_hex_value
+    assert_equal('#C96E63', _render_css_color('#C96E63'))
+  end
+
+  def test_css_color_function_value
+    assert_equal('rgb(0 0 0 / 50%)', _render_css_color('rgb(0 0 0 / 50%)'))
+  end
+
+  def test_css_color_name
+    assert_equal('var(--color-primary-accent, primary-accent)', _render_css_color('primary-accent'))
+  end
+
+  def test_css_color_keyword
+    assert_equal('var(--color-red, red)', _render_css_color('red'))
+  end
+
+  def test_css_color_strips_whitespace
+    assert_equal('var(--color-red, red)', _render_css_color('  red  '))
+  end
+
+  def test_css_color_empty
+    assert_equal('', _render_css_color(''))
+  end
+
+  def test_css_color_custom_prefix
+    assert_equal('var(--c-red, red)', _render_css_color('red', 'css_color' => { 'prefix' => 'c' }))
+  end
+
   private
+
+  def _render_css_color(color, config = {})
+    site = Jekyll::Site.new(Jekyll.configuration(config.merge('quiet' => true)))
+    Liquid::Template
+      .parse('{{ color | to_css_color }}')
+      .render!({ 'color' => color }, registers: { site: site })
+  end
 
   def _assert_html_sections(html, sections)
     assert_equal(sections, parse_html_sections(html), 'Sections don\'t match')

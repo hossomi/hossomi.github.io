@@ -36,13 +36,21 @@ title: Início
 
 <section id="work">
   <h1>Meu trabalho</h1>
-  <p>
-    Trabalho como desenvolvedor de software desde 2015 (atualmente procurando emprego).
-    Minha principal área de atuação é desenvolvimento de backend de serviços web, mas também já atuei em automação de pipelines e observabilidade.
-  </p>
-  <p>
-    Trabalhei mais de 10 anos com Java e Spring Boot, mas também trabalho com Python, C#, Javascript e Typescript. A linguagem dificilmente é um obstáculo :)
-  </p>
+  <div class="section-content">
+    <div class="section-text">
+      <p>
+        Trabalho como desenvolvedor de software desde 2015 (atualmente procurando emprego).
+        Minha principal área de atuação é desenvolvimento de backend de serviços web, mas também já atuei em automação de pipelines e observabilidade.
+      </p>
+      <p>
+        Trabalhei mais de 10 anos com Java e Spring Boot, mas também trabalho com Python, C#, Javascript e Typescript. A linguagem dificilmente é um obstáculo :)
+      </p>
+      {% include components/skills.html %}
+    </div>
+    <div class="section-side">
+      {% include components/jobs.html tilt="-3deg" %}
+    </div>
+  </div>
 </section>
 
 <section id="projects">
