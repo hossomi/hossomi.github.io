@@ -12,7 +12,7 @@
         title: The card title.
 {% endcomment %}
 
-{% assign locale = page.collection | default: site.default_language %}
+{% assign locale = page.collection | default: site.default_locale %}
 {% assign local_data=site.data[locale] %}
 {% assign title=local_data.widgets.jobs.title %}
 

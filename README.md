@@ -3,7 +3,7 @@
 Personal website built with Jekyll 4.
 
 - Sketchbook look-and-feel (see [Design](#design)).
-- Supports multiple languages (see [Languages](#languages)).
+- Supports multiple locales (see [Locales](#locales)).
 
 ## Design
 
@@ -57,7 +57,7 @@ The project structure is the **standard Jekyll layout with additional features**
 
 **Notes**:
   - Any elemente MAY use site configuration and assets.
-  - `content`, `page.collection` and `site.default_language` usage don't need to be documented.
+  - `content`, `page.collection` and `site.default_locale` usage don't need to be documented.
 
 The table below describes the general project structure that MUST be respected. The following subsections describe the additional features.
 
@@ -67,11 +67,11 @@ The table below describes the general project structure that MUST be respected. 
 | `_includes/`           | Blocks.                                                                                  |
 | `_plugins/`            | Ruby plugins.                                                                            |
 | `_data/`               | Site data files (global).                                                                |
-| `_data/{language}/`    | Site data files (localized).                                                             |
+| `_data/{locale}/`      | Site data files (localized).                                                             |
 | `_config.yml`          | Site configuration.                                                                      |
-| `index.html`           | Home page. MUST be a symbolic link to `content/_{default language}/index.html`.          |
+| `index.html`           | Home page. MUST be a symbolic link to `content/_{default locale}/index.html`.            |
 | `index.scss`           | Style entrypoint. MUST ONLY imports style files from `styles/`. MAY contain frontmatter. |
-| `content/_{language}/` | Content (localized).                                                                     |
+| `content/_{locale}/`   | Content (localized).                                                                     |
 | `styles/`              | Styles. MAY contain variable files.                                                      |
 | `scripts/`             | Scripts.                                                                                 |
 | `assets/images/`       | Images. MAY contain subfolders to organize by category.                                  |
@@ -113,16 +113,16 @@ General rules:
 | `mixins/`    | Reusable and mixins.                                                             |
 | `variables/` | Variable files. MUST NOT contain style definitions.                              |
 
-### Languages
+### Locales
 
-The site supports multiple languages. Each language has its own folders:
-- `content/_{language}/`: content pages.
-- `_data/{language}/`: site data files.
+The site supports multiple locales. Each locale has its own folders:
+- `content/_{locale}/`: content pages.
+- `_data/{locale}/`: site data files.
 
 General rules:
-- **Default**: MUST use portuguese as default language.
-- **Content and data only**: layouts and includes MUST be language-agnostic. If they contain text, it must come from localized data files.
-- **URL**: language MUST be in the URL (e.g. `{base url}/pt/about`) except the landing page.
+- **Default**: MUST use portuguese as default locale.
+- **Content and data only**: layouts and includes MUST be locale-agnostic. If they contain text, it must come from localized data files.
+- **URL**: locale MUST be in the URL (e.g. `{base url}/pt/about`) except the landing page.
 
 ## Development
 

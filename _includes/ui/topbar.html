@@ -1,36 +1,36 @@
 {% comment %}
   Topbar with language selection.
-  Clicking a language should redirect to the current page in its corresponding language.
+  Clicking a locale should redirect to the current page in its corresponding locale.
 
   page:
-    collection: The current page language.
+    collection: The current page locale.
     url: The current page URL.
   site:
-    default_language: Default language for pages outside collections.
+    default_locale: Default locale for pages outside collections.
     data:
-      ui.topbar.languages[]:
-        - collection: The language collection name.
-          label: The language label.
+      ui.topbar.locales[]:
+        - collection: The locale collection name.
+          label: The locale label.
 {% endcomment %}
 
-{% assign current_language = page.collection | default: site.default_language %}
+{% assign current_locale = page.collection | default: site.default_locale %}
 
 <div class="topbar">
-  <div class="topbar-languages">
-    {% for language in site.data.ui.topbar.languages %}
+  <div class="topbar-locales">
+    {% for locale in site.data.ui.topbar.locales %}
       {% unless forloop.first %}-{% endunless %}
-      {% if language.collection == current_language %}
-        <span>{{ language.label }}</span>
+      {% if locale.collection == current_locale %}
+        <span>{{ locale.label }}</span>
       {% else %}
         {% comment %}
           The site home page sits outside a collection, so must check it.
         {% endcomment %}
         {% if page.collection %}
-          {% assign language_url = page.url | replace_first: page.collection, language.collection %}
+          {% assign locale_url = page.url | replace_first: page.collection, locale.collection %}
         {% else %}
-          {% assign language_url = language.collection | append: page.url %}
+          {% assign locale_url = locale.collection | append: page.url %}
         {% endif %}
-        <a href="{{ language_url }}">{{ language.label }}</a>
+        <a href="{{ locale_url }}">{{ locale.label }}</a>
       {% endif %}
     {% endfor %}
   </div>

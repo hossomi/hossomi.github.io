@@ -6,7 +6,7 @@ navbar:
     - url: projects
 
 topbar:
-  languages:
+  locales:
     - collection: pt
       label: Português
     - collection: en

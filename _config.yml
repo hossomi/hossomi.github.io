@@ -1,6 +1,6 @@
 title: Marcelo Hossomi
 url: 'https://hossomi.github.io'
-default_language: pt
+default_locale: pt
 
 defaults:
   - scope:

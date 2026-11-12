@@ -13,7 +13,7 @@
     widgets/facts.js
 {% endcomment %}
 
-{% assign locale = page.collection | default: site.default_language %}
+{% assign locale = page.collection | default: site.default_locale %}
 {% assign local_data = site.data[locale] %}
 
 {% withcontent components/card.html

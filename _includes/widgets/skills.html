@@ -13,7 +13,7 @@
         levels[]: List of level names in order of proficiency (lower to higher). Must match the names in the resume.
 {% endcomment %}
 
-{% assign locale     = page.collection | default: site.default_language %}
+{% assign locale     = page.collection | default: site.default_locale %}
 {% assign local_data = site.data[locale] %}
 
 {% assign skill_samples = site.data.widgets.skills.samples | default: 3 %}
