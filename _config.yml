@@ -32,4 +32,3 @@ exclude:
   - CLAUDE.md
   - README.md
   - Rakefile
-  - tests
