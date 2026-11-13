@@ -49,10 +49,10 @@ The project structure is the **standard Jekyll layout with additional features**
     - MAY use site data.
 
 **Additional files**: Any element MAY use the following additional files:
-  - **Style**: `styles/{type}/{element}.scss`
-  - **Script**: `scripts/{type}/{element}.js`
+  - **Style**: `_sass/{type}/{element}.scss`
   - **Data (global)**: `_data/{type}.yml -> {element}.*`
   - **Data (localized)**: `_data/{locale}/{type}.yml -> {element}.*`
+  - **Script**: `scripts/{type}/{element}.js`
   - **Exceptions**: any file that is used by multiple elements MAY ignore those restrictions.
 
 **Notes**:
@@ -61,23 +61,22 @@ The project structure is the **standard Jekyll layout with additional features**
 
 The table below describes the general project structure that MUST be respected. The following subsections describe the additional features.
 
-| Path                   |                                                                                          |
-| ---------------------- | ---------------------------------------------------------------------------------------- |
-| `_layouts/`            | Layouts.                                                                                 |
-| `_includes/`           | Blocks.                                                                                  |
-| `_plugins/`            | Ruby plugins.                                                                            |
-| `_data/`               | Site data files (global).                                                                |
-| `_data/{locale}/`      | Site data files (localized).                                                             |
-| `_config.yml`          | Site configuration.                                                                      |
-| `index.html`           | Home page. MUST be a symbolic link to `content/_{default locale}/index.html`.            |
-| `index.scss`           | Style entrypoint. MUST ONLY imports style files from `styles/`. MAY contain frontmatter. |
-| `content/_{locale}/`   | Content (localized).                                                                     |
-| `styles/`              | Styles. MAY contain variable files.                                                      |
-| `scripts/`             | Scripts.                                                                                 |
-| `assets/images/`       | Images. MAY contain subfolders to organize by category.                                  |
-| `assets/fonts/`        | Fonts.                                                                                   |
-| `tests`                | Plugin an dscripts tests.                                                                |
-| `.github/`             | Deployment workflows.                                                                    |
+| Path                   |                                                                                                    |
+| ---------------------- | -------------------------------------------------------------------------------------------------- |
+| `_layouts/`            | Layouts.                                                                                           |
+| `_includes/`           | Blocks.                                                                                            |
+| `_plugins/`            | Ruby plugins.                                                                                      |
+| `_data/`               | Site data files (global).                                                                          |
+| `_data/{locale}/`      | Site data files (localized).                                                                       |
+| `_sass/`               | Styles. MAY contain variable files.                                                                |
+| `_config.yml`          | Site configuration.                                                                                |
+| `content/_{locale}/`   | Content (localized). The default locale `index.html` MUST have `permalink: /` to be the home page. |
+| `scripts/`             | Scripts.                                                                                           |
+| `assets/css/main.scss` | Style entrypoint. MUST ONLY imports style files from `_sass/`. MAY contain frontmatter.            |
+| `assets/images/`       | Images. MAY contain subfolders to organize by category.                                            |
+| `assets/fonts/`        | Fonts.                                                                                             |
+| `tests`                | Plugin an dscripts tests.                                                                          |
+| `.github/`             | Deployment workflows.                                                                              |
 
 ### Includes
 
@@ -98,13 +97,13 @@ General rules:
 
 ### Styles
 
-This site uses a **single style entrypoint `index.scss`** that imports other style files from the styles folder above.
+This site uses a **single style entrypoint `assets/css/main.scss`** that imports other style files from the `_sass` folder.
 
 General rules:
 1. **SASS**: MUST use Dart SASS with module system. MUST import with `@use`, never with `@import`.
 2. **Variables and mixins**: color, layout, typography and other site-wide reusable values MUST be declared as variables or mixins. Style files MUST use them for their purpose.
 3. **Separation**: styles SHOULD be in coherent separate files and imported by the style entrypoint.
-4. **Structure**: the `styles` folder structure should be as described in the **additional files** section above in addition to the table below.
+4. **Structure**: the `_sass` folder structure should be as described in the **additional files** section above in addition to the table below.
 
 | Path         |                                                                                  |
 | ------------ | -------------------------------------------------------------------------------- |

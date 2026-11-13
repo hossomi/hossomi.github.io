@@ -2,11 +2,7 @@
   Topbar with language selection.
   Clicking a locale should redirect to the current page in its corresponding locale.
 
-  page:
-    collection: The current page locale.
-    url: The current page URL.
   site:
-    default_locale: Default locale for pages outside collections.
     data:
       ui.topbar.locales[]:
         - collection: The locale collection name.
@@ -22,15 +18,13 @@
       {% if locale.collection == current_locale %}
         <span>{{ locale.label }}</span>
       {% else %}
-        {% comment %}
-          The site home page sits outside a collection, so must check it.
-        {% endcomment %}
-        {% if page.collection %}
-          {% assign locale_url = page.url | replace_first: page.collection, locale.collection %}
+        {% assign target = site[locale.collection] | where: "slug", page.slug | first %}
+        {% if target %}
+          {% assign locale_url = target.url %}
         {% else %}
-          {% assign locale_url = locale.collection | append: page.url %}
+          {% assign locale_url = "/" | append: locale.collection | append: "/" | append: page.slug %}
         {% endif %}
-        <a href="{{ locale_url }}">{{ locale.label }}</a>
+        <a href="{{ locale_url | relative_url }}">{{ locale.label }}</a>
       {% endif %}
     {% endfor %}
   </div>

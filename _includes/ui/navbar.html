@@ -1,35 +1,30 @@
 {% comment %}
   Navbar with tabs. URL and localized label comes from data files, matched by index.
 
-  page:
-    collection: The current page locale.
   site:
-    default_locale: Default locale for pages outside collections.
     data:
       ui.navbar.tabs[]:
-        - url: Tab URL.
+        - url: Tab page URL.
       [locale]:
         ui.navbar.tabs[]:
           - label: Tab label.
 {% endcomment %}
 
 {% assign locale = page.collection | default: site.default_locale %}
-{% assign local = site.data[locale] %}
+{% assign local_data = site.data[locale] %}
 
 <nav>
   <div class="navbar-content">
     {% for tab in site.data.ui.navbar.tabs %}
-      {% comment %}
-        The site home page sits outside a collection, so must check it.
-      {% endcomment %}
-      {% if page.collection %}
-        {% assign tab_url = tab.url %}
+      {% assign tab_label = local_data.ui.navbar.tabs[forloop.index0] %}
+      {% assign target = site[locale] | where: "slug", tab.url | first %}
+      {% if target %}
+        {% assign tab_url = target.url %}
       {% else %}
-        {% assign tab_url = locale | append: "/" | append: tab.url %}
-      {% endif  %}
-      {% assign tab_local = local.ui.navbar.tabs[forloop.index0] %}
+        {% assign tab_url = "/" | append: locale | append: "/" | append: tab.url %}
+      {% endif %}
 
-      <a href="{{ tab_url }}">{{ tab_local.label }}</a>
+      <a href="{{ tab_url | relative_url }}">{{ tab_label.label }}</a>
     {% endfor %}
   </div>
 </nav>

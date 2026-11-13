@@ -8,7 +8,7 @@ footer {
   color: colors.$foreground-light;
 
   background-color: colors.$primary-dark;
-  background-image: url("/assets/images/backgrounds/hardcover.svg");
+  background-image: url("../images/backgrounds/hardcover.svg");
 }
 
 header {
@@ -28,7 +28,7 @@ div.page {
   flex-grow: 1;
 
   background-color: colors.$background-main;
-  background-image: url("/assets/images/backgrounds/paper.svg");
+  background-image: url("../images/backgrounds/paper.svg");
 
   box-shadow: 0 8px 16px colors.$shadow-dark;
 

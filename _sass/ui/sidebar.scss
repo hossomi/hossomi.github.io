@@ -4,7 +4,6 @@
 @use "mixins/decoration";
 
 aside {
-  // Stick to the top of the page
   position: sticky;
   top: 0;
   align-self: flex-start;

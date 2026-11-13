@@ -1,5 +1,6 @@
 title: Marcelo Hossomi
 url: 'https://hossomi.github.io'
+baseurl: ''
 default_locale: pt
 
 defaults:
@@ -28,8 +29,7 @@ collections:
 excerpt_separator: ""
 
 exclude:
+  - CLAUDE.md
   - README.md
+  - Rakefile
   - tests
-
-sass:
-  sass_dir: styles

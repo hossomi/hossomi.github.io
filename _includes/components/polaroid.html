@@ -7,5 +7,5 @@
 {% endcomment %}
 
 <div class="polaroid" style ="transform: rotate({{ include.tilt | default: '0' }})">
-    <div class="picture" style="background-image: url({{ include.url }})"></div>
+    <div class="picture" style="background-image: url({{ include.url | relative_url }})"></div>
 </div>

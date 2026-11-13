@@ -1,10 +1,6 @@
 @use "sass:math";
 @use "variables/layout";
 
-// Tilt is picked randomly at build time for each stamp position
-$stamp-count: 5;
-$stamp-max-tilt: 4deg;
-
 ul.skills {
   display: flex;
   gap: layout.$spacing-medium;

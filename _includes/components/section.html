@@ -9,5 +9,5 @@
 
 <section id="{{ include.id | default: include.title | slugify }}">
   <h1>{{ include.title }}</h1>
-  {{ include.content | markdownify }}
+  {{ include.content }}
 </section>
