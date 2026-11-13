@@ -2,7 +2,11 @@
 @use "variables/layout";
 @use "variables/typography";
 
-div.jobs {
+div.card.jobs {
+  width: auto;
+  min-width: 15rem;
+  aspect-ratio: auto;
+
   div.card-content {
     > ul {
       padding: 0;

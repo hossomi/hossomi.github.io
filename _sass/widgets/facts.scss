@@ -1,13 +1,7 @@
 @use "variables/typography";
 
 div.card.facts {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  align-content: start;
-
   div.card-content > p {
-    grid-column: 1 / -1;
     margin: 0;
-    overflow-y: auto;
   }
 }

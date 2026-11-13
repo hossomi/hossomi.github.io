@@ -18,13 +18,11 @@
     {% for tab in site.data.ui.navbar.tabs %}
       {% assign tab_label = local_data.ui.navbar.tabs[forloop.index0] %}
       {% assign target = site[locale] | where: "slug", tab.url | first %}
-      {% if target %}
-        {% assign tab_url = target.url %}
-      {% else %}
-        {% assign tab_url = "/" | append: locale | append: "/" | append: tab.url %}
+
+      {% if target && target.slug != page.slug %}
+        <a href="{{ target.url | relative_url }}">{{ tab_label.label }}</a>
       {% endif %}
 
-      <a href="{{ tab_url | relative_url }}">{{ tab_label.label }}</a>
     {% endfor %}
   </div>
 </nav>

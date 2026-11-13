@@ -7,6 +7,10 @@
 div.card {
   @include decoration.tape();
   @include decoration.hover-shadow();
+  
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-content: start;
 
   width: 15rem;
   aspect-ratio: 1.6;
