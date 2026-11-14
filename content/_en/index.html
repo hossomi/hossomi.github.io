@@ -1,5 +1,38 @@
 ---
 layout: page
+title: Home
 ---
 
-<h1>Home</h1>
+{% section "Welcome!" %}
+  This is my humble space on the internet! Here I'll talk about me, my work, my projects, my art and whatever else :)
+
+  This page is just a small summary. Make yourself at home and feel free to explore around for more details!
+{% endsection %}
+
+{% section "About me" %}
+  I was born in 1992 in Presidente Prudente, São Paulo. Life has taken me to places in Brazil and abroad, but nowadays I live in Curitiba, Paraná.
+
+  I play Taiko (japanese drums) since the japanese immigration centenary in 2008.
+  I also like drawing (traditional), games (mostly PC), plants, animals and music.
+  
+  {% subsection "side" %}
+    {% include widgets/facts.html tilt="2deg" %}
+  {% endsubsection %}
+{% endsection %}
+
+{% section "My work" %}
+  I'm a software developer since 2015 (currently open to work).
+  I'm specialized in backend web development, but I've also worked on pipeliens automation and observability.
+
+  I have over 10 years of experience in Java and Spring Boot! I can also work with Python, JavaScript and TypeScript if needed. Language is rarely a blocker :)
+  
+  {% include widgets/skills.html %}
+
+  {% subsection "side" %}
+    {% include widgets/jobs.html tilt="-2deg" %}
+  {% endsubsection %}
+{% endsection %}
+
+{% section "My projects" %}
+  Currently my only project is this website!
+{% endsection %}
