@@ -7,10 +7,10 @@
 
 @use "fonts";
 @use "site";
+@use "common";
 
 @use "layouts/base";
 @use "layouts/page";
-@use "layouts/index";
 
 @use "ui/topbar";
 @use "ui/navbar";

@@ -6,7 +6,12 @@ section {
   div.section-content {
     display: grid;
     grid-template-columns: 1fr auto;
-    gap: layout.$gutter;
+    column-gap: layout.$gutter;
+
+    // Extend main subsection to full width if there's no side subsection
+    div.section-main:not(:has(~div.section-side)) {
+      grid-column: 1 / -1;
+    }
 
     div.section-side {
       min-height: 100%;

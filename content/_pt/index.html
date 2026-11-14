@@ -4,56 +4,36 @@ title: Início
 permalink: /
 ---
 
-<section id="welcome">
-  <h1>Bem vindo!</h1>
-  <p>
-    Este é o meu humilde espaço na internet! Aqui vou falar sobre mim, meu trabalho, meus projetos, minha arte e o que mais eu quiser :)
-  </p>
-  <p>
-    Veja um pequeno resumo de tudo abaixo. Fique à vontade para explorar as outras páginas para mais detalhes!
-  </p>
-</section>
+{% section "Bem vindo!" %}
+  Este é o meu humilde espaço na internet! Aqui vou falar sobre mim, meu trabalho, meus projetos, minha arte e o que mais eu quiser :)
 
-<section id="about">
-  <h1>Sobre mim</h1>
-  <div class="section-content">
-    <div class="section-text">
-      <p>
-        Nasci em 1992 em Presidente Prudente, São Paulo. A vida me levou a alguns lugares pelo Brasil e afora, mas atualmente moro em Curitiba, Paraná.
-      </p>
-      <p>
-        Pratico Taiko (tambores japoneses) desde o centenário da imigração japonesa em 2008.
-        Também gosto de desenho (tradicional), jogos (principalmente PC), plantas, animais e música.
-      </p>
-    </div>
-    <div class="section-side">
-      {% include widgets/facts.html tilt="2deg" %}
-    </div>
-  </div>
-</section>
+  Veja um pequeno resumo de tudo abaixo. Fique à vontade para explorar as outras páginas para mais detalhes!
+{% endsection %}
 
-<section id="work">
-  <h1>Meu trabalho</h1>
-  <div class="section-content">
-    <div class="section-text">
-      <p>
-        Trabalho como desenvolvedor de software desde 2015 (atualmente procurando emprego).
-        Minha principal área de atuação é desenvolvimento de backend de serviços web, mas também já atuei em automação de pipelines e observabilidade.
-      </p>
-      <p>
-        Trabalhei mais de 10 anos com Java e Spring Boot, mas também trabalho com Python, C#, Javascript e Typescript. A linguagem dificilmente é um obstáculo :)
-      </p>
-      {% include widgets/skills.html %}
-    </div>
-    <div class="section-side">
-      {% include widgets/jobs.html tilt="-3deg" %}
-    </div>
-  </div>
-</section>
+{% section "Sobre mim" %}
+  Nasci em 1992 em Presidente Prudente, São Paulo. A vida me levou a alguns lugares pelo Brasil e afora, mas atualmente moro em Curitiba, Paraná.
+  
+  Pratico Taiko (tambores japoneses) desde o centenário da imigração japonesa em 2008.
+  Também gosto de desenho (tradicional), jogos (principalmente PC), plantas, animais e música.
+  
+  {% subsection "side" %}
+    {% include widgets/facts.html tilt="2deg" %}
+  {% endsubsection %}
+{% endsection %}
 
-<section id="projects">
-  <h1>Meus projetos</h1>
-  <p>
-    Meu único projeto no momento é este site!
-  </p>
-</section>
+{% section "Meu trabalho" %}
+  Trabalho como desenvolvedor de software desde 2015 (atualmente procurando emprego).
+  Minha principal área de atuação é desenvolvimento de backend de serviços web, mas também já atuei em automação de pipelines e observabilidade.
+  
+  Trabalhei mais de 10 anos com Java e Spring Boot, mas também trabalho com Python, C#, Javascript e Typescript. A linguagem dificilmente é um obstáculo :)
+  
+  {% include widgets/skills.html %}
+
+  {% subsection "side" %}
+    {% include widgets/jobs.html tilt="-2deg" %}
+  {% endsubsection %}
+{% endsection %}
+
+{% section "Meus projetos" %}
+  Meu único projeto no momento é este site!
+{% endsection %}
