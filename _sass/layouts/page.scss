@@ -51,8 +51,15 @@ div.page {
         }
         
         section {
-          // Keep headers below the sticky navbar when jumping to them
+          // Keep section header below the sticky navbar when jumping to it.
           scroll-margin-top: layout.$navbar-height;
+          // Keep previous section out of view.
+          margin-top: layout.$navbar-height;
+
+          &:last-child {
+            // Minimal height to allow scrolling a section up to the top.
+            min-height: calc(100vh - layout.$navbar-height);
+          }
         }
       }
     }
