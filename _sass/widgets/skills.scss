@@ -1,18 +1,20 @@
 @use "sass:math";
 @use "variables/layout";
 
+$skills-per-row: 4;
+
 ul.skills {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: layout.$spacing-medium;
 
   margin: layout.$spacing-large 0;
-  padding: layout.$spacing-small;
+  padding: layout.$spacing-small layout.$spacing-large;
 
   list-style: none;
 
   > li {
-    flex: 1;
-    min-width: 0;
-    max-width: 20%;
+    flex: 0 1 calc((100% - #{$skills-per-row - 1} * #{layout.$spacing-medium}) / #{$skills-per-row});
   }
 }
