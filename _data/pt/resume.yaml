@@ -1,0 +1,173 @@
+basics:
+  name: Marcelo Yukio Bressan Hossomi
+  label: Engenheiro de software sênior
+  location:
+    city: Curitiba
+    region: Paraná
+    countryCode: BR
+  profiles:
+    - network: LinkedIn
+      url: https://linkedin.com/in/marcelohossomi/
+    - network: GitHub
+      url: https://github.com/hossomi
+  summary: |-
+    Engenheiro de software sênior com 10+ anos de experiência entregando plataformas backend distribuídas, escaláveis e resilientes com Java, Spring Boot, .NET e AWS.
+    Escalei a plataforma de voz programável da Bandwidth para 200 chamadas/segundo no pico, desenvolvendo media streaming e enfileiramento de chamadas, o que praticamente zerou as chamadas com falha por limite de taxa.
+    Profissional de confiança da Bandwidth, British Telecom e Naehas.
+
+objective: Crescer como arquiteto de software.
+
+work:
+  - name: BaxEnergy
+    url: https://www.baxenergy.com
+    location:
+      address: Remoto
+      region: Sicília
+      countryCode: IT
+    position: Engenheiro de software sênior
+    startDate: "2025-04"
+    endDate: "2026-10"
+    description: Fornecedora de software de gestão de energia renovável, parte da Yokogawa desde 2024. Sua plataforma Energy Studio Pro monitora e controla 2.000+ usinas de energia renovável, somando 140 GW em 50+ países.
+    summary: Desenvolvi o Energy Studio Pro, uma plataforma .NET single-tenant de 50+ serviços em infraestrutura do cliente ou Azure, VMs Windows e Kubernetes. Entreguei frontend (AngularJS), backend (.NET), integração de dispositivos e automação de pipelines (Octopus Deploy, GitHub Actions) em 4 times.
+    highlights:
+      - Liderei a integração de OpenTelemetry em 10+ serviços Windows legados, publicando logs, métricas e traces no SigNoz em todos os ambientes de teste e de clientes. Substituí a leitura de arquivos de log por conexão remota por busca, filtros e dashboards no navegador para os times de desenvolvimento e suporte.
+      - Migrei 100+ pipelines de CI/CD de Azure DevOps para GitHub Actions com workflows compartilhados e parametrizados e scripts Python, fazendo deploy em VMs Windows e Kubernetes. Reduzi o número de pipelines quase pela metade e o código de pipelines em ~75%.
+      - Desenvolvi integrações com 5+ fabricantes de dispositivos solares, eólicos e hidrelétricos via SFTP, APIs REST, bancos de dados e OPC UA. Os dispositivos integrados de todos os clientes somavam 50 mil+, publicando ~1 milhão de sinais de dados.
+      - Desenvolvi uma busca avançada de tarefas agendadas, incluindo sua UI em AngularJS, para a EnergieTEAM, empresa francesa de energia renovável que opera 500+ dispositivos em 100+ usinas, e a demonstrei ao cliente.
+      - Apresentei seminários técnicos sobre observabilidade e monitoramento para ~30 pessoas nos encontros presenciais anuais na Itália.
+    keywords: [.NET, C#, OpenTelemetry, GitHub Actions, Kubernetes, Python, Azure DevOps, Azure]
+
+  - name: Encora - Naehas
+    url: https://www.naehas.com
+    location:
+      city: Campinas
+      region: São Paulo
+      countryCode: BR
+    position: Engenheiro de software sênior
+    startDate: "2024-05"
+    endDate: "2025-04"
+    description: Fornecedora de software para fintechs que atende grandes instituições financeiras, incluindo Wells Fargo, Bank of America e Pathward. Sua plataforma automatiza a gestão de produtos e preços, ofertas personalizadas e compliance regulatório.
+    summary: Desenvolvi novas funcionalidades, melhorei a performance e modernizei a arquitetura da plataforma Naehas, um grande monolito em Java, Spring Boot e Hibernate. Liderei o planejamento da sua transição para microsserviços.
+    highlights:
+      - Otimizei um script Python de cliente no processo de publicação de materiais para 10 mil+ arquivos personalizados, reduzindo o tempo de publicação de vários dias para menos de 4h.
+      - Liderei o planejamento da transição do monolito para microsserviços, documentando os domínios da plataforma (gestão de conteúdo, coleta, publicação e entrega) e apresentando um roadmap de um ano aos stakeholders.
+      - Desenvolvi uma estratégia de investigação documentando padrões de log e caminhos de código, resolvendo em dias bugs que levavam semanas para outros desenvolvedores. Tornei-me a referência do suporte ao cliente para bugs de alta prioridade.
+    keywords: [Java, Spring Boot, Hibernate, Python]
+
+  - name: Encora - Bandwidth
+    url: https://www.bandwidth.com
+    location:
+      city: Campinas
+      region: São Paulo
+      countryCode: BR
+    position: Engenheiro de software sênior
+    startDate: "2019-04"
+    endDate: "2024-05"
+    description: Provedora de plataforma de comunicações como serviço (CPaaS) que oferece APIs de voz, mensagens e 911 sobre sua própria rede cloud-native em 65+ países.
+    summary: Escalei a v2 da plataforma de voz programável para 200 chamadas/segundo no pico com Java, Spring Boot, APIs REST e SIP, entregando funcionalidades como gravação de voz, enfileiramento de chamadas e media streaming. Também impulsionei observabilidade, refatoração do código SIP, demos para stakeholders e mentoria.
+    highlights:
+      - Liderei a migração de ~10 serviços da plataforma de voz de OpenShift e Jenkins para AWS (ECS, EC2, Route 53, CloudFormation, CDK) com Terraform, GitHub Actions, Python e Bash.
+      - Desenvolvi um framework unificado de testes E2E em Java, multiplicando os testes E2E por 10, de dezenas para centenas, sem aumentar significativamente o tempo de build. Construí sobre ele um serviço de monitoramento 24/7 e um dashboard em React, executando cenários críticos de chamadas a cada 30 segundos e detectando problemas antes dos relatos de clientes.
+      - Desenvolvi media streaming, bifurcando a mídia das chamadas para endpoints dos clientes via WebSockets para transcrição em tempo real, gravação e serviços de IA, com pico de 50 streams/segundo e 1.000+ streams ativos.
+      - Desenvolvi o enfileiramento de chamadas, retendo até 5 minutos de backlog de chamadas drenado no limite de taxa de cada cliente. Reduzi as chamadas com falha por limite de 10-20% nos horários de pico para praticamente zero.
+      - Implementei logs, métricas e traces centralizados com Prometheus, Grafana e depois Datadog, substituindo métricas extraídas de logs, com alertas e dashboards no Datadog gerenciados em Terraform.
+      - Refatorei o código de tratamento SIP em uma API e DSL em 2 semanas, implementando a parte SIP do media streaming em 2 dias após um mês de tentativas sem sucesso no código antigo.
+      - Viajei à Índia para treinar 8 novos contratados por uma semana e os mentorei depois. Eles passaram a entregar consistentemente em menos de 2 meses.
+      - Apresentei demos interativas de novas funcionalidades, como media streaming e enfileiramento de chamadas, para ~10 stakeholders e membros do time de produto.
+    keywords: [Java, Spring Boot, SIP, AWS, Terraform, GitHub Actions, Datadog, Prometheus, WebSockets, React, AWS CDK, Docker, OpenShift, Jenkins, Grafana, Python, Bash, TypeScript]
+
+  - name: Encora - British Telecom
+    url: https://www.bt.com
+    location:
+      city: Campinas
+      region: São Paulo
+      countryCode: BR
+    position: Engenheiro de software
+    startDate: "2015-12"
+    endDate: "2019-04"
+    description: Maior provedora de telefonia fixa, banda larga e serviços móveis do Reino Unido, atendendo 30 milhões+ de consumidores em ~180 países.
+    summary: Desenvolvi plataformas unificadoras em Java integrando diversos serviços de telecomunicações de terceiros, como BroadWorks.
+    highlights:
+      - Refatorei um serviço que lia mensagens JSON de filas ActiveMQ com Apache Camel, usando reflection e annotations em Java para reduzir o código em 50%+ e algumas integrações para 5-10 linhas. Depois o substituí por Spring Boot.
+      - Movi uma integração gargalo de sessões TCP do monolito para um serviço consumidor com Apache Kafka, agrupando as trocas em lotes para aumentar o throughput de ~20 para 150 requisições/segundo por sessão.
+      - Liderei a reimplementação de um serviço legado sem código-fonte, fazendo engenharia reversa e documentando 50+ funcionalidades (200+ endpoints e operações).
+    keywords: [Java, Spring Boot, Apache Kafka]
+
+education:
+  - institution: Shibaura Institute of Technology
+    area: Engenharia de computação
+    studyType: Intercâmbio
+    startDate: "2014-04"
+    endDate: "2015-04"
+  - institution: Universidade de São Paulo
+    area: Engenharia de computação
+    studyType: Bacharelado
+    startDate: "2010-01"
+    endDate: "2016-01"
+
+certificates:
+  - name: AWS Certified Solutions Architect - Associate
+    issuer: Amazon Web Services
+    date: "2024-05-10"
+    url: https://cp.certmetrics.com/amazon/en/public/verify/credential/8204658cd4fc4efbabeebda8dd73d049
+
+publications:
+  - name: Mathematical programming-based approaches for multi-facility glass container production planning
+    publisher: Computers & Operations Research
+    releaseDate: "2016-10"
+    url: https://doi.org/10.1016/j.cor.2016.02.019
+  - name: A relax-and-fix with fix-and-optimize heuristic applied to multi-level lot-sizing problems
+    publisher: Journal of Heuristics
+    releaseDate: "2015"
+    url: https://doi.org/10.1007/s10732-015-9295-0
+  - name: Solucionando o Problema Capacitado de Dimensionamento de Lotes Multi-Nível combinando Heurísticas de Construção e Melhoria
+    publisher: Simpósio Brasileiro de Pesquisa Operacional (SBPO)
+    releaseDate: "2013-09"
+    url: https://www.academia.edu/48382751/Solucionando_o_Problema_Capacitado_de_Dimensionamento_de_Lotes_Multi_N%C3%ADvel_combinando_Heur%C3%ADsticas_de_Constru%C3%A7%C3%A3o_e_Melhoria
+  - name: Genetic algorithm, MIP and improvement heuristic applied to the MLCLP with backlogging
+    publisher: 2013 IEEE Congress on Evolutionary Computation
+    releaseDate: "2013-06"
+    url: https://doi.org/10.1109/CEC.2013.6557738
+
+skills:
+  - name: Backend
+    level: Avançado
+    keywords: [Java, Spring Boot, REST, SIP, Hibernate]
+  - name: DevOps
+    level: Avançado
+    keywords: [Docker, GitHub Actions]
+  - name: Cloud
+    level: Avançado
+    keywords: [AWS, AWS ECS, AWS EC2, AWS S3, AWS Route 53, AWS CloudFormation, AWS CDK]
+  - name: Backend
+    level: Proficiente
+    keywords: [.NET, C#, Python, WebSockets, Apache Kafka, Bash]
+  - name: Bancos de dados
+    level: Proficiente
+    keywords: [SQL, PostgreSQL, MySQL, SQL Server]
+  - name: DevOps
+    level: Proficiente
+    keywords: [Kubernetes, OpenShift, Terraform, Jenkins]
+  - name: Observabilidade
+    level: Proficiente
+    keywords: [OpenTelemetry, Datadog, Prometheus]
+  - name: DevOps
+    level: Prático
+    keywords: [Azure DevOps]
+  - name: Cloud
+    level: Prático
+    keywords: [Azure]
+  - name: Observabilidade
+    level: Prático
+    keywords: [Grafana]
+  - name: Frontend
+    level: Prático
+    keywords: [React, TypeScript]
+
+languages:
+  - language: Português brasileiro
+    fluency: Nativo
+  - language: Inglês
+    fluency: Fluente
+  - language: Japonês
+    fluency: Conversacional

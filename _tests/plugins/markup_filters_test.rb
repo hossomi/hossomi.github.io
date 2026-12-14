@@ -2,8 +2,8 @@ require 'minitest/autorun'
 require 'jekyll'
 require_relative '../../_plugins/filters'
 
-class CustomFiltersTest < Minitest::Test
-  include Jekyll::CustomFilters
+class MarkupFiltersTest < Minitest::Test
+  include Jekyll::MarkupFilters
 
   SECTIONS_TEMPLATE = Liquid::Template.parse(<<~LIQUID)
     {%- assign sections = html | parse_html_sections -%}

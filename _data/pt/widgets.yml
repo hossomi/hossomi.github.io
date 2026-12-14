@@ -10,7 +10,7 @@ jobs:
   title: Últimos trabalhos
 
 skills:
-  levels: [Competente, Proficiente, Especialista]
+  levels: [Avançado, Proficiente, Prático]
 
 languages:
-  levels: [Conversacional, Profissional, Fluente, Nativo]
+  levels: [Nativo, Fluente, Profissional, Conversacional]

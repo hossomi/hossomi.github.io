@@ -7,7 +7,7 @@ jobs:
   title: Last jobs
 
 skills:
-  levels: [Competent, Proficient, Expert]
+  levels: [Advanced, Proficient, Practical]
 
 languages:
-  levels: [Conversational, Professional, Fluent, Native]
+  levels: [Native, Fluent, Professional, Conversational]

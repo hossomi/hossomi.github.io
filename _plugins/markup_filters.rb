@@ -1,13 +1,13 @@
 require 'nokogiri'
 
 module Jekyll
-  module CustomFilters
+  module MarkupFilters
     DEFAULT_CSS_COLOR_PREFIX = 'color'.freeze
 
     # Resolves a color reference into a CSS color value:
-    # - Custom property ("--color-primary-accent") → "var(--color-primary-accent)"
-    # - CSS color value ("#C96E63", "rgb(...)")    → unchanged
-    # - Name ("primary-accent", "red")             → "var(--color-primary-accent, primary-accent)"
+    # - Custom properties are wrapped in `var(<in>)`;
+    # - CSS colors (e.g. `#FFCC00`, `rgb(...)`) are returned as-is;
+    # - Color name (e.g. `primary`, `red`) are wrapped in `var(--<prefix>-<in>, <in>)`
     # The custom property prefix is configured in _config.yml (css_color.prefix).
     def to_css_color(input)
       return input if input.nil?
@@ -17,7 +17,7 @@ module Jekyll
 
       if color.start_with?('--')
         "var(#{color})"
-      elsif color.start_with?('#') || color.include?('(')
+      elsif color.start_with?('#') || color.start_with?('rgb(')
         color
       else
         "var(--#{css_color_prefix}-#{color}, #{color})"
@@ -46,4 +46,4 @@ module Jekyll
   end
 end
 
-Liquid::Template.register_filter(Jekyll::CustomFilters)
+Liquid::Template.register_filter(Jekyll::MarkupFilters)
